@@ -1,49 +1,41 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-11-29T14:49:05.337Z",
+  "generatedAt": "2026-11-29T21:58:35.314Z",
   "status": "ok",
-  "message": "Found 5 article(s) published on 2026-11-29.",
+  "message": "Found 4 article(s) published on 2026-11-30.",
   "articles": [
     {
-      "title": "How Ghanaian designer Kwame Adusei is shaping luxury fashion - CNN",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa3BQNm1fRGJiaVIyemE3Z3FsdzZ6Z1d1QnJLemU5cnljNDMtRk1xMDBqc0IxS3lNOW1lSTUzRFE5bjZGdGNTMFczenp0Nnc3a3JmeGk2S29GclJuczdSdWNfOFJuUjZRaXY2RUhRMGJGb2NXdDhpZ3dHSHV2RndVZTlaS3BoMzN6aVh2SlN4b0NnZ0V4ZjgxSW5Ncw?oc=5",
-      "source": "CNN",
-      "publishedAt": "Sat, 28 Nov 2026 18:38:00 GMT",
-      "description": "How Ghanaian designer Kwame Adusei is shaping luxury fashion CNN",
+      "title": "From Camden to Couture: Why Fashion Brands Are Betting on Creator Collaborations - www.rvcj.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMmtwbDNIWEJEWldqb2JHbUFrSVhNZEZReWZnU0FHajlpX0drWGVyUmV3aWlMV2N2YnJlU1d4NjJWUldzc0VIblRjbW9mc29Jb3ZFZjlNQUY1ci1ZYXR6VDBBZGxyMFVpWi1WcjBuTDZsazVzUmU5YXYwRmFLTndEZkhYT1VJVkU0eS0xaTdTd095V21NZW82Y3RMaFR1MUJNRlAw?oc=5",
+      "source": "www.rvcj.com",
+      "publishedAt": "Sun, 29 Nov 2026 16:33:27 GMT",
+      "description": "From Camden to Couture: Why Fashion Brands Are Betting on Creator Collaborations www.rvcj.com",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "Our fashion experts reveal the best Mytheresa Black Friday finds - London Evening Standard",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0llNnkxS3FXazBjdHVpQWFkOW5DYlBCcmpyZFVLTzN1Y29mYXQwRmVjaVJad3h1bGZnWE9YWVpPZ1p5SWlPazFhVTRQNVJyYV9JYVFTdVBaQW1RRjNDaU1yZVhxdzZIY0hYNEVqTmdCQmUwaFl4UE5acnhTN1htWTZDQUNzUUExSGJWMXYtcGR5RXppWGlleTVnRWE4ekU?oc=5",
+      "source": "London Evening Standard",
+      "publishedAt": "Sun, 29 Nov 2026 17:21:39 GMT",
+      "description": "Our fashion experts reveal the best Mytheresa Black Friday finds London Evening Standard",
       "feed": "Google News - luxury fashion"
     },
     {
-      "title": "SarahWyte Luxury Promotes African Heritage Through Contemporary Fashion, AI Innovation - THISDAYLIVE",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY3BFcDZvWDVTUWRNcTNxZUVncl9ObV9pZlZGeWF4Ykp4NnpOMnR2YUhfNzVIeHMwRU9Ba1BDaHczVldMTWhHdzlZR2NjV1FVVENzcmRJbG1vQmRzM1VxRE9ibU9tNVFNb3Ewa0ozVDRhbnNESmx0Vm1TdWY0UUU0dGluSjdNaUlXWW5uT1d4MllHaVNJSzFzTGkwNkE3MFppd0hjTXF0akNTMHJwWldrcVBsdFJ3ZThXZ2czOHhnMXo0OWc?oc=5",
-      "source": "THISDAYLIVE",
-      "publishedAt": "Sat, 28 Nov 2026 17:32:01 GMT",
-      "description": "SarahWyte Luxury Promotes African Heritage Through Contemporary Fashion, AI Innovation THISDAYLIVE",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "David Koma Exits Blumarine - The Business of Fashion",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92STJnb3MxTFNEdmJoWnN0Z3RpNEZGckhJZzRzeWl0Zy0tdHlUZ0V3NkJURDZaMkZ6aDdwTmh5YVRRWmZCWjUxb0F6Z0FKWU9IcFk2bTZ3TXNJS1VxQlpQdFlScmdVYlc0ZGs1bzY2SVFlZFhCOFh3bGVPUUk0UQ?oc=5",
-      "source": "The Business of Fashion",
-      "publishedAt": "Sun, 29 Nov 2026 09:49:12 GMT",
-      "description": "David Koma Exits Blumarine The Business of Fashion",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "Finance executives are driving Hong Kong’s luxury homes market. Can it last? - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUllQmRRYUtXRlQ0dlpZd0pjWmRfZ3B0ZmVIUGRocG10bUE0T0tGc0phbHdKMnFidE5scmptNUhBNXBoTEV3SWZfc19JYUJDTlhRMVZoVkgzM0RvY1hpTTNWejh5NHJfMklvRHNWdXh5QVdxR21IdDZkZnhualhjbWY0dTlzeGRiekdUSGFJR3JIcWJ5NVVpTnlnX0VEaXZmUDd0NjUwU2tIbGZ5OHNESzlkNFROaVBQWjVB?oc=5",
-      "source": "South China Morning Post",
-      "publishedAt": "Sun, 29 Nov 2026 06:00:14 GMT",
-      "description": "Finance executives are driving Hong Kong’s luxury homes market. Can it last? South China Morning Post",
+      "title": "Luxury Mountain Resort Market Roadmap: Expected to Reach New Heights by 2034 - openPR.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZGY3eEtlcG8zS0Frd3llRDF0cm1XVy1ydmU2Z1VFQkk5V3VfQkFvWnZvajRUVm9oY1VNczlZSWEwbklkSnhZT1pIT0JnazFIbHpxa19ndWFnZHoyZENDRGdmQ3k3cXNESTZ0QW1xRFpBRVpHS0lrMnZsaXY3c29TeG9ZbXVqTXRWbThCRURwdFNiWUJyd0lWbUFWcw?oc=5",
+      "source": "openPR.com",
+      "publishedAt": "Sun, 29 Nov 2026 16:32:04 GMT",
+      "description": "Luxury Mountain Resort Market Roadmap: Expected to Reach New Heights by 2034 openPR.com",
       "feed": "Google News - luxury business"
     },
     {
-      "title": "Huge Lancashire estate with luxury homes and VIP bar on the market for £7m - Yahoo News UK",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObGt2VHRnWHNrSXVjS3Z1STd5MWNzUnBkZFJsdHFhNFUyYmxjeHlQeTJSbVVqa1c4WEpxc0lESjJGZTBQNVpidUVzeVFmTWVHeXVSWVhsVFpFSHY2TXVaWkVHVFpORDh6QWVuaWdMMFRXRWUzbnJGbUV4V05Sc0lvcldB?oc=5",
-      "source": "Yahoo News UK",
-      "publishedAt": "Sun, 29 Nov 2026 05:00:00 GMT",
-      "description": "Huge Lancashire estate with luxury homes and VIP bar on the market for £7m Yahoo News UK",
-      "feed": "Google News - luxury business"
+      "title": "The *free* Jewelry Wire Sunday list of links (week of Nov. 29 - The Jewelry Wire",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VSnRQQUxOazItUUpXSGdhTThBcDVjQ0hWc2ZQU2luRzZJMzVlS3RLLWtlNnJwckxaRnY2YXIxakxDMTFqWEJiMzVxdFNaQUVLYXgzWW9JWDk4QnNhVFVDQmVKUmRxTndxSnM1WlpwMEpZWEU4Z0lJU2tYVQ?oc=5",
+      "source": "The Jewelry Wire",
+      "publishedAt": "Sun, 29 Nov 2026 16:30:54 GMT",
+      "description": "The *free* Jewelry Wire Sunday list of links (week of Nov. 29 The Jewelry Wire",
+      "feed": "Google News - luxury lifestyle"
     }
   ],
   "fetchWarnings": []
