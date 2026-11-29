@@ -1,9 +1,9 @@
 {
   "date": "2026-11-29",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-11-28T21:57:48.042Z",
+  "generatedAt": "2026-11-29T04:49:23.965Z",
   "status": "ok",
-  "message": "Found 4 article(s) published on 2026-11-29.",
+  "message": "Found 5 article(s) published on 2026-11-29.",
   "articles": [
     {
       "title": "How Ghanaian designer Kwame Adusei is shaping luxury fashion - CNN",
@@ -20,6 +20,14 @@
       "publishedAt": "Sat, 28 Nov 2026 19:05:53 GMT",
       "description": "Exclusive £1.49m home combining luxury living, golf and beach access now on sale East Lothian Courier",
       "feed": "Google News - luxury business"
+    },
+    {
+      "title": "On brand: Rayni Williams’ growing world of luxury - The Real Deal",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY2hQTW1MVGFtWTctYy1qdXZfZ3EyYWpzOHlyX3A1U0FUMldJbkVnVm15cmNFN1NIUUNOeTlCQ3lJalZ6U0lGRlZ1YkxYYldKOHo1ZXdIWE5ETVV2WDNkenNkOWhTSGlOR091UC05cGp4eWtsWGhKY0MyZkszdjRrejFNZC1KMkNwN09KMXhkeUFHTU5yVW5nLVVLamd4Zw?oc=5",
+      "source": "The Real Deal",
+      "publishedAt": "Sat, 28 Nov 2026 17:59:59 GMT",
+      "description": "On brand: Rayni Williams’ growing world of luxury The Real Deal",
+      "feed": "Google News - luxury fashion"
     },
     {
       "title": "Ajman strengthens its position in the global luxury travel market at ILTM Cannes 2026 - Zawya",
