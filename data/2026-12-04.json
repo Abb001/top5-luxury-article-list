@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Taipei",
+  "generatedAt": "2026-12-03T16:57:59.401Z",
+  "status": "ok",
+  "message": "Found 4 article(s) published on 2026-12-04.",
+  "articles": [
+    {
+      "title": "Marriott unveils St. Regis Estates, a new resi-style luxury brand - LATTE Luxury News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUs5VUVwRE1ia2ZhMHpwSVlmYmFKSjZseWwzU3ZYZGJhcUV5YU9WUm96dThkaEw5amQ2cEd5NnhsWWY4NnZGbTAxVVcwRjdpZTlwcEdUME9ORUIwN0s2Y1NYUTBqYnpoaHJ0MGxBSE1iWVZXbFgzTExSNS02WGZJTXB0aEZuOUo2ZzBodWFCOFZMZGdPY0MwMF8ydTJ0U2o1Mzd6UENB?oc=5",
+      "source": "LATTE Luxury News",
+      "publishedAt": "Thu, 03 Dec 2026 16:49:35 GMT",
+      "description": "Marriott unveils St. Regis Estates, a new resi-style luxury brand LATTE Luxury News",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "London, Paris and Mallorca top European luxury hotel market - Green Street News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONGlzR0hEUHZPLXhJSzE2b2t1cEhUNmYyZ3NuV2hZeTRJQmFNZ2RlZDloT29NZ3M1Z25sVkFjd3haQ0NfRGVRRGM3RVhaX2hzVk01NG8yLWREbVF1aVBMUmFFWk1wTVZiMFVBaU1NemV3QVlnQXo5bHFwZUMzNURjclg4eVhJREh1LUZHalpKNE5ZcWJ2enEyaUZNbw?oc=5",
+      "source": "Green Street News",
+      "publishedAt": "Thu, 03 Dec 2026 16:35:35 GMT",
+      "description": "London, Paris and Mallorca top European luxury hotel market Green Street News",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Kering's CEO says the luxury industry has turned into a battle for market share amid slowing growth - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMFAyNTNuWG5PRERjckRkTmk4aTNtd2IyWURocG9Qc1B6RFBPaEQ3a3YwRDNjTGEyMTc4aDBqeGcySWd4Q0NtbXg4VlEtU215WjdublVBSlVhaEdtQ19Zc1lPS3dhSEJUU3g4cGJvb0htU25yVzE5R3hPVHlQaU9VQUJFeTRjTW4tc09TV1BBM09VYjNSV3FUaGo3RjhlWGZpMWNtTEl4dG1uWUNtYXJJQk9kNUsyT1g1TEpxajdTNS1qWlpnMVp4ekJjOWhnMzdDUlZtREZKQUx5Tk9naGlXVHl5M0lwSms?oc=5",
+      "source": "marketscreener.com",
+      "publishedAt": "Thu, 03 Dec 2026 16:14:04 GMT",
+      "description": "Kering's CEO says the luxury industry has turned into a battle for market share amid slowing growth marketscreener.com",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "AI could matter more than the Fed for housing in 2027, analyst says - Mortgage Professional America",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbS1FUDlBc0VHeHVCVW9UYkcxMnl2dVNZbHJ6MTcwX3VyNDZzZVVpdkZpZzJJSEMzbldhVm02bkQ3VXBtVDZsUDFJQWhxeUh3YWxrY1dWbkRid2JOWFV6aG1MOEtrTnVqY2ZrX0JKdmJPYTFVbkRJLXIwQ3A4aHpBT1B0RGJ3TDRybGljTEdVMFdQdWVCcnpSeEhkNmw5VVZaU0Z2VmxobXVMZjJGSVhvS096Ylp1cEh5Z0Fz?oc=5",
+      "source": "Mortgage Professional America",
+      "publishedAt": "Thu, 03 Dec 2026 16:11:53 GMT",
+      "description": "AI could matter more than the Fed for housing in 2027, analyst says Mortgage Professional America",
+      "feed": "Google News - luxury business"
+    }
+  ],
+  "fetchWarnings": []
+}
