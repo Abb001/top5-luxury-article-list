@@ -1,41 +1,49 @@
 {
   "date": "2026-12-04",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-03T16:57:59.401Z",
+  "generatedAt": "2026-12-04T12:15:34.203Z",
   "status": "ok",
-  "message": "Found 4 article(s) published on 2026-12-04.",
+  "message": "Found 5 article(s) published on 2026-12-04.",
   "articles": [
     {
-      "title": "Marriott unveils St. Regis Estates, a new resi-style luxury brand - LATTE Luxury News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUs5VUVwRE1ia2ZhMHpwSVlmYmFKSjZseWwzU3ZYZGJhcUV5YU9WUm96dThkaEw5amQ2cEd5NnhsWWY4NnZGbTAxVVcwRjdpZTlwcEdUME9ORUIwN0s2Y1NYUTBqYnpoaHJ0MGxBSE1iWVZXbFgzTExSNS02WGZJTXB0aEZuOUo2ZzBodWFCOFZMZGdPY0MwMF8ydTJ0U2o1Mzd6UENB?oc=5",
-      "source": "LATTE Luxury News",
-      "publishedAt": "Thu, 03 Dec 2026 16:49:35 GMT",
-      "description": "Marriott unveils St. Regis Estates, a new resi-style luxury brand LATTE Luxury News",
+      "title": "Luxury Briefing: Can Dior and Chanel turn cultural hype into sales? - Glossy",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSW51c09RQkRxallYX3hHeS13VWVIU3pmVW1iNXRkMldwd2h1VWNlcXIyU1ViOXZtcjFPLVFuRjN1bXY3ZWozZ2dsYkVTNEV1TlBETnF3Mk9HSFVFRlJUNnZXd3dnT211UWRNQl9QRUFYTFRfQll3RExaZnlUT0NRcU1Pb1FSTmNDcWY4aFVPck5XeWs?oc=5",
+      "source": "Glossy",
+      "publishedAt": "Fri, 04 Dec 2026 09:50:19 GMT",
+      "description": "Luxury Briefing: Can Dior and Chanel turn cultural hype into sales? Glossy",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Dior or Chanel, no luxury of resting on their laurels - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWUhoU2d3U3VUbURCeDBxdDU0dGJvMm8td0dqTXdkUTNabmZzWHZFbEZKOWQybDZhbFJ2QjNxWGYwQk84X25zZmtxOTRpaXVnOWV4R21NelJIc3N2VFlfSE15VWpEMnkxRVVkNDMxbWpqR3ptazN5cHpZenNNR0gxS0txNW5qeEQyRHF2WjNQZHd5UmVQcWt2SmphTC10ZmlBbGM0bEtzZWpTcE1XVDBVTWF3RHU2bmVISG01NHVwS3ZRMndsX1Q5amxKRmdyZ19nTlhONkdFdHdkQ0dlTk5jb2M2WUFpTlpwbGVSQkVKYVhBcVHSAfgBQVVfeXFMUDRMT29jMTBvNnFYZjBiX29nZ2JaMURhYmFuaEJUVHZ6Rjc0NGtiQktibnBlMjhENHZKWlF6ODZkeUxoX0pEV19CZUFLc01ZdXh5WEIwRnBvdGtCXzV6ZDBTblNCeHdzRi1MbGY2eGN1WnI3WUQ4Y09FVkZsNjRYa0pHVmtiaUNsOFdhcjFrazhIaXFBN01nNnczaDI2N1hoSzhka2xCOFVoWFgydTJJdTB2NEc1ZE94Q0wxczlZWld4OUEtNGNpZW9YWmdydm9IbnU1MGdtRHRmQUFlNGVueG5nMFlYUGY0NVlMTG04ZkRCaUpJSUU1b0Q?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "description": "Dior or Chanel, no luxury of resting on their laurels The Economic Times",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Berenberg Cuts Price Target, Estimates for LVMH Amid 'Multiple' Luxury Headwinds in Q4 - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWDNFcWdmY3RZWU1WZ3h5QXBzcWF0d29HTkprUnpibWhpYTJIQ1F5emQ0a3ZaX1R0YktuRVRxUFBOczdzem9qUkUzc0JIRVBsTjFPSEFrRWdUcm9oNW94OVJkdUVkOVFWZFU2WGkwOTF6VHcxbFV6d0xOX0ZnS3FGN2dPd3RvMmxTUGhxMUhOQUxtQ1hqaW5QVGFxUlBRcWg2TnRMY2psMW0wdGNuTUhqa0xscUJzMS1COGRHUUdocEt0cVM2aUpjSXdpRnlBTTQtUGc?oc=5",
+      "source": "www.marketscreener.com",
+      "publishedAt": "Fri, 04 Dec 2026 10:36:17 GMT",
+      "description": "Berenberg Cuts Price Target, Estimates for LVMH Amid 'Multiple' Luxury Headwinds in Q4 www.marketscreener.com",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Luxury vintage, designer archives and rentals: Une Robe Un Soir, an exceptional fashion destination in Paris - Sortir à Paris",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQWE5kejRhZ19ob2hzTGRFUElzQnRuRVkteWlHdGMwTmhNaS1iSkJfNTlHbEx0c2pGenBzUUt0WHFlUFFOcTAzT2ZPRF96UDlPQjdkcUM3SHdsRm5VTHRBOG1PNlAyNnlwUmhSTDNudGR1ME1IYTVEdDNkc2E0blAwSnpOajlIMVRKUDc3TFB0VWZFby12eUJDeV9yRmpvQnVPVm05Qm1XbHM5WW9xRUNiQWVkbnhDdUZBZ2MyclNGakd6NXZJOTE1cHdsNTJQV2ctMW5NMkZlZ240alRMbXJidUFLT1QwX2R5NmVSZmRVSlJobXpUcVhrWTJtV01ZbGJEZ2RjT3dqeTdTaHozNEMxT20zUWYxMFVCdjN5ampkM08?oc=5",
+      "source": "Sortir à Paris",
+      "publishedAt": "Fri, 04 Dec 2026 10:09:20 GMT",
+      "description": "Luxury vintage, designer archives and rentals: Une Robe Un Soir, an exceptional fashion destination in Paris Sortir à Paris",
       "feed": "Google News - luxury fashion"
     },
     {
-      "title": "London, Paris and Mallorca top European luxury hotel market - Green Street News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONGlzR0hEUHZPLXhJSzE2b2t1cEhUNmYyZ3NuV2hZeTRJQmFNZ2RlZDloT29NZ3M1Z25sVkFjd3haQ0NfRGVRRGM3RVhaX2hzVk01NG8yLWREbVF1aVBMUmFFWk1wTVZiMFVBaU1NemV3QVlnQXo5bHFwZUMzNURjclg4eVhJREh1LUZHalpKNE5ZcWJ2enEyaUZNbw?oc=5",
-      "source": "Green Street News",
-      "publishedAt": "Thu, 03 Dec 2026 16:35:35 GMT",
-      "description": "London, Paris and Mallorca top European luxury hotel market Green Street News",
-      "feed": "Google News - luxury business"
-    },
-    {
-      "title": "Kering's CEO says the luxury industry has turned into a battle for market share amid slowing growth - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMFAyNTNuWG5PRERjckRkTmk4aTNtd2IyWURocG9Qc1B6RFBPaEQ3a3YwRDNjTGEyMTc4aDBqeGcySWd4Q0NtbXg4VlEtU215WjdublVBSlVhaEdtQ19Zc1lPS3dhSEJUU3g4cGJvb0htU25yVzE5R3hPVHlQaU9VQUJFeTRjTW4tc09TV1BBM09VYjNSV3FUaGo3RjhlWGZpMWNtTEl4dG1uWUNtYXJJQk9kNUsyT1g1TEpxajdTNS1qWlpnMVp4ekJjOWhnMzdDUlZtREZKQUx5Tk9naGlXVHl5M0lwSms?oc=5",
-      "source": "marketscreener.com",
-      "publishedAt": "Thu, 03 Dec 2026 16:14:04 GMT",
-      "description": "Kering's CEO says the luxury industry has turned into a battle for market share amid slowing growth marketscreener.com",
-      "feed": "Google News - luxury business"
-    },
-    {
-      "title": "AI could matter more than the Fed for housing in 2027, analyst says - Mortgage Professional America",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbS1FUDlBc0VHeHVCVW9UYkcxMnl2dVNZbHJ6MTcwX3VyNDZzZVVpdkZpZzJJSEMzbldhVm02bkQ3VXBtVDZsUDFJQWhxeUh3YWxrY1dWbkRid2JOWFV6aG1MOEtrTnVqY2ZrX0JKdmJPYTFVbkRJLXIwQ3A4aHpBT1B0RGJ3TDRybGljTEdVMFdQdWVCcnpSeEhkNmw5VVZaU0Z2VmxobXVMZjJGSVhvS096Ylp1cEh5Z0Fz?oc=5",
-      "source": "Mortgage Professional America",
-      "publishedAt": "Thu, 03 Dec 2026 16:11:53 GMT",
-      "description": "AI could matter more than the Fed for housing in 2027, analyst says Mortgage Professional America",
-      "feed": "Google News - luxury business"
+      "title": "Dior Set To Hold It's First Ever Irish Fashion Show. - SPIN1038",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN3c2bnBvRWwzLVltaTd2MDZTRjQxSENRbldjNEpNeFFpNTZCdDhIeEp2NWFYYXVQTFR3SkJuZW43eVhoRG1Zek9YNFNadGpmX1BzMkRQQTdla2xjUlJCS0tZOWtBYjBlMEo2c20ybnVvZ0xyczc3VlYzbUwtWktIRVA4bC16bG1VaDlqaDZlU1QxN1U?oc=5",
+      "source": "SPIN1038",
+      "publishedAt": "Fri, 04 Dec 2026 08:34:56 GMT",
+      "description": "Dior Set To Hold It's First Ever Irish Fashion Show. SPIN1038",
+      "feed": "Google News - luxury fashion"
     }
   ],
   "fetchWarnings": []
