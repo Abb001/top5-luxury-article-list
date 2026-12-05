@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Taipei",
+  "generatedAt": "2026-12-05T22:08:39.338Z",
+  "status": "ok",
+  "message": "Found 3 article(s) published on 2026-12-06.",
+  "articles": [
+    {
+      "title": "Pokemon gets luxury fashion collection featuring $500 Pikachu heels - Dexerto",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHViRGlJMzVRVlhMTlZlWVJrSmtyRXBtQVllLTNQYXl0Q0tyaFlrUi1DYkhkamItV1BjVGtEZXlra3NYYzM0b09BWTdiX2FScDJZRDZCMy01dWNxWjRwd0QtOG1yMXl1WmR5NlFyellHbmdLeHh1U2lkMnFBLXQwTnpyM244RzlUVEk4ZnJSVG5mUzZrVzJTNHJ5R21LTF9YN2hCcndHa3NGdEk?oc=5",
+      "source": "Dexerto",
+      "publishedAt": "Sat, 05 Dec 2026 17:54:56 GMT",
+      "description": "Pokemon gets luxury fashion collection featuring $500 Pikachu heels Dexerto",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "HTWWLife Maps Luxury Hospitality Longevity Opportunities - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLUN1UGxtckh3My1HZGJsSkNOcGhuSEhFOU1EZml3VGlhWUs0NUx3V0pSaTUwWVRRUkxXekpDV1Q5Z1RyMmR0cmJsMG1IUWZzd0IwV1BPVFQzbHZsLUE0NHJMR1dYdmJvdW9zOXF4SGpwZ0ZrbUJOZ0F0V1ZxSC01SGpaTEdrSVlvYmozQzJNMXpudw?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "Sat, 05 Dec 2026 19:52:00 GMT",
+      "description": "HTWWLife Maps Luxury Hospitality Longevity Opportunities Wisevoter",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Haute off the ground: How designers are turning lichens, seaweed and cactus into wearable fashion - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMUdoXzRuOEozYzJsN2huSmF4d3UwMk9Mb1hCS0puLWxLVHI2ZWNJNW10YkVjU05JTlpmczVUc2x6YzYtZnZrOFBETk9NNG84OTFkai1CbXR1U0dudGctR2xuX3hMQjIzMTNtTC1Xdnd3Y1VTRGVXMUJGZk02OEZES2VxQTA3SzVjNU9xdTV2b3hkSWN0YTl0VzJQR0Zwd0F6Qjl6ZXB6RmduUjVuZ29ZNEhBUkhWN1BkZUd5blhUc1hxZHhQMTdxVjNDNllqemc2Nk0wZkFzaWtqWGprNmF2VFZsMENvVTdlS3lBVUowdlBIa1dKVjlSeEhB0gH_AUFVX3lxTE5xR0Z1TGdLbDduSkNyNFpXTE5sNGtscFdPYTNSZDF4RjZZcW5hZFZCSXREc0tnWE5TUjJDdlMzU0Z5ZTRTeHZzTzk5MFZERWVZaEs4N0RGaW16RTlya1FMNTVjUUtFaXgxQlhHMHZURWF6Q1ZjZ0poZGV0Y2xnLVJIVGFZQ1VNTlBlMlNpREFPV3phVUNWWEtvQ3FzS1ZrUkpFSlJWWmFveVdyMGktMGRMUGM4S2ZuUTRTWWlESEtHbWVkdE5Id0xwUnRaWldsLWZnODYtNS1pdVZnbmNFc2M2eExfUTNkTktKNExla25jLXJiQWhhLUxMb25QRkJLaw?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "Sat, 05 Dec 2026 18:29:02 GMT",
+      "description": "Haute off the ground: How designers are turning lichens, seaweed and cactus into wearable fashion The Economic Times",
+      "feed": "Google News - luxury lifestyle"
+    }
+  ],
+  "fetchWarnings": []
+}
