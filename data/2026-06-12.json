@@ -1,7 +1,7 @@
 {
   "date": "2026-06-12",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-06T05:01:45.992Z",
+  "generatedAt": "2026-12-06T14:56:19.304Z",
   "status": "ok",
   "message": "Found 1 article(s) published on 2026-06-12.",
   "articles": [
@@ -15,6 +15,6 @@
     }
   ],
   "fetchWarnings": [
-    "Error: Google News - luxury business failed: 429 Too Many Requests"
+    "Error: Google News - luxury lifestyle failed: 429 Too Many Requests"
   ]
 }
