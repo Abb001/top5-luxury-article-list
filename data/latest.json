@@ -1,25 +1,17 @@
 {
   "date": "2026-12-06",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-05T22:08:39.338Z",
+  "generatedAt": "2026-12-06T05:01:46.028Z",
   "status": "ok",
-  "message": "Found 3 article(s) published on 2026-12-06.",
+  "message": "Found 2 article(s) published on 2026-12-06.",
   "articles": [
     {
       "title": "Pokemon gets luxury fashion collection featuring $500 Pikachu heels - Dexerto",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHViRGlJMzVRVlhMTlZlWVJrSmtyRXBtQVllLTNQYXl0Q0tyaFlrUi1DYkhkamItV1BjVGtEZXlra3NYYzM0b09BWTdiX2FScDJZRDZCMy01dWNxWjRwd0QtOG1yMXl1WmR5NlFyellHbmdLeHh1U2lkMnFBLXQwTnpyM244RzlUVEk4ZnJSVG5mUzZrVzJTNHJ5R21LTF9YN2hCcndHa3NGdEk?oc=5",
       "source": "Dexerto",
-      "publishedAt": "Sat, 05 Dec 2026 17:54:56 GMT",
+      "publishedAt": "Sat, 05 Dec 2026 19:50:23 GMT",
       "description": "Pokemon gets luxury fashion collection featuring $500 Pikachu heels Dexerto",
       "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "HTWWLife Maps Luxury Hospitality Longevity Opportunities - Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLUN1UGxtckh3My1HZGJsSkNOcGhuSEhFOU1EZml3VGlhWUs0NUx3V0pSaTUwWVRRUkxXekpDV1Q5Z1RyMmR0cmJsMG1IUWZzd0IwV1BPVFQzbHZsLUE0NHJMR1dYdmJvdW9zOXF4SGpwZ0ZrbUJOZ0F0V1ZxSC01SGpaTEdrSVlvYmozQzJNMXpudw?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "Sat, 05 Dec 2026 19:52:00 GMT",
-      "description": "HTWWLife Maps Luxury Hospitality Longevity Opportunities Wisevoter",
-      "feed": "Google News - luxury business"
     },
     {
       "title": "Haute off the ground: How designers are turning lichens, seaweed and cactus into wearable fashion - The Economic Times",
@@ -30,5 +22,7 @@
       "feed": "Google News - luxury lifestyle"
     }
   ],
-  "fetchWarnings": []
+  "fetchWarnings": [
+    "Error: Google News - luxury business failed: 429 Too Many Requests"
+  ]
 }
