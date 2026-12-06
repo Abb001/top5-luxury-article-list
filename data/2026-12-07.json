@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Taipei",
+  "generatedAt": "2026-12-06T22:12:30.277Z",
+  "status": "ok",
+  "message": "Found 2 article(s) published on 2026-12-07.",
+  "articles": [
+    {
+      "title": "APAC Holds Top Share As Luxury Perfume Market Targets $25b - Retail News Asia",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkItZ1h1SHRzNld4a3k0NEpvMmhQNWxYTG5yXzRWU0NscmxFWkF5OGJCTWNxRWozWUh2WGhVdzBpdkJ0QUNDZzVRcm92cnRCSWhFVHNxVW9qUHpHY21fZEVoU2ZXSVhfTjdHV2trUmVyMjJSNzZDVUFMaGtfNEw3bHhSQ1lXdGVQTXJSTEZR?oc=5",
+      "source": "Retail News Asia",
+      "publishedAt": "Sun, 06 Dec 2026 18:09:27 GMT",
+      "description": "APAC Holds Top Share As Luxury Perfume Market Targets $25b Retail News Asia",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Taylor Swift Wears $12,000 Accessory With Special Tie to Travis Kelce - Complex",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaDVTRFRRbmZkQ0NyVHhud0tTSlp0QWVfTlcwS1E2elZrS0N4UkVCRzhMNWRZYW16OGxwVU82Q3I1cHdUWjZVaks1UzUtajVzaWhKa05rYVNQc2NWcVBKcmlsSHZhcXVKbW53NU42Z1RlY2JnYnc2Tjk3QmlQeWhka1RCc0ZxSDNFdGxnSHFqZlc?oc=5",
+      "source": "Complex",
+      "publishedAt": "Sun, 06 Dec 2026 17:08:49 GMT",
+      "description": "Taylor Swift Wears $12,000 Accessory With Special Tie to Travis Kelce Complex",
+      "feed": "Google News - luxury lifestyle"
+    }
+  ],
+  "fetchWarnings": []
+}
