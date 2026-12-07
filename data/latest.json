@@ -1,25 +1,49 @@
 {
   "date": "2026-12-07",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-06T22:12:30.277Z",
+  "generatedAt": "2026-12-07T05:28:04.225Z",
   "status": "ok",
-  "message": "Found 2 article(s) published on 2026-12-07.",
+  "message": "Found 5 article(s) published on 2026-12-07.",
   "articles": [
     {
-      "title": "APAC Holds Top Share As Luxury Perfume Market Targets $25b - Retail News Asia",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkItZ1h1SHRzNld4a3k0NEpvMmhQNWxYTG5yXzRWU0NscmxFWkF5OGJCTWNxRWozWUh2WGhVdzBpdkJ0QUNDZzVRcm92cnRCSWhFVHNxVW9qUHpHY21fZEVoU2ZXSVhfTjdHV2trUmVyMjJSNzZDVUFMaGtfNEw3bHhSQ1lXdGVQTXJSTEZR?oc=5",
-      "source": "Retail News Asia",
-      "publishedAt": "Sun, 06 Dec 2026 18:09:27 GMT",
-      "description": "APAC Holds Top Share As Luxury Perfume Market Targets $25b Retail News Asia",
+      "title": "Luxury Fashion 2027: The Blue Wave Is Bad News for Gucci - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQUw3YUNzU3RzU3VZNXVlRVZIWTdUNHcta29kMEtVbnJGVFYwODJULVlocFZZTC1tQldhY2dRTnNKWUw2bXQ3UnpvRDlLd050enJHV284TDhZV19LNHFXTzdZZ3duLVNKWlFGLVMyOVVQTmx5RFJ0SnZCY3F2S2lXSTFvYkFMQkdJT2FWLXVxQjhiZlBhZnhuZHJadVk5T0xHMXpzekdRcXdTQTlTV0E?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "Mon, 07 Dec 2026 05:00:00 GMT",
+      "description": "Luxury Fashion 2027: The Blue Wave Is Bad News for Gucci Bloomberg",
       "feed": "Google News - luxury business"
     },
     {
-      "title": "Taylor Swift Wears $12,000 Accessory With Special Tie to Travis Kelce - Complex",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaDVTRFRRbmZkQ0NyVHhud0tTSlp0QWVfTlcwS1E2elZrS0N4UkVCRzhMNWRZYW16OGxwVU82Q3I1cHdUWjZVaks1UzUtajVzaWhKa05rYVNQc2NWcVBKcmlsSHZhcXVKbW53NU42Z1RlY2JnYnc2Tjk3QmlQeWhka1RCc0ZxSDNFdGxnSHFqZlc?oc=5",
-      "source": "Complex",
-      "publishedAt": "Sun, 06 Dec 2026 17:08:49 GMT",
-      "description": "Taylor Swift Wears $12,000 Accessory With Special Tie to Travis Kelce Complex",
+      "title": "Sabrina Carpenter's Dior Look: The Rise of Provocative Preppy Fashion - InsightTrendsWorld",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUFlMmloQTdFMDhTNjl4X3NQVUZxSGYzRDdsSUtxZXdob1N2cFUzTFhpVEFVam9JZjhtNnhncFNoTDlvc2VweXJ5ZFRxdktMbVUwTDFnN04xcHl2R2QzZ0VpS3Y1dWwxdEZmZjM5R2pCOWFMWS1Od3ozeXVNVmQxWWFZX0lMSUs4Y0lKVzdIRFVKdmN1M1cwR3E0SElBNWFYUlhpOFhLb00wVWR3?oc=5",
+      "source": "InsightTrendsWorld",
+      "publishedAt": "Sun, 06 Dec 2026 21:37:28 GMT",
+      "description": "Sabrina Carpenter's Dior Look: The Rise of Provocative Preppy Fashion InsightTrendsWorld",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Cettire (ASX:CTT): Online Luxury Retailer Builds Traction in Its Market - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc256amZPUFh3MEJraEFtQk1rdTNKR1VzbnpVVE5KYmxWbFJSOFlrMjR6dUN0WG1fZFhDM3NKZGNadEktdzF2WS15SXMzLWJLdG05TGkxVGVKN2hTTW02NmZyNXV1aFZkeUtScEhOQnQtdmRJa2hhY0ZCZzVpWHc3VF84TUhCSjZhb3NiR1JSSk1oQm5KZm93dnVVSFFyS210YlVPdjFNRDd4LU9XckE?oc=5",
+      "source": "Kalkine Media",
+      "publishedAt": "Mon, 07 Dec 2026 00:53:00 GMT",
+      "description": "Cettire (ASX:CTT): Online Luxury Retailer Builds Traction in Its Market Kalkine Media",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Inside the Standing Ground exhibition of haute couture creations by Clare designer Michael Stewart - IMAGE Magazine",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcG5RMDA4R3hRY0Q3b0V0UnhHRWxWVzA2Z25Yek1GVmdTOGJDaVM5alUyUFd6YkJEQkRxZ0VNakZuM3pqVzF3Vjgwb1pCVDA0ak43aFRZMXRGM3hVRXVsYndZSmVaRWhFcVc2MFVwQmh5TzhMczVJQWlZc3hieGVydWtWbmxZcm5tcWl2NDIwQ1lFQXZoSkpUYUZHN1pUVUpvWHhIaFlOMVNoTUVlVWVhWllxNW1KeUt3ODcwaUF0LUNVQ3QzamN0NWlJRk0?oc=5",
+      "source": "IMAGE Magazine",
+      "publishedAt": "Mon, 07 Dec 2026 00:04:42 GMT",
+      "description": "Inside the Standing Ground exhibition of haute couture creations by Clare designer Michael Stewart IMAGE Magazine",
       "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "Luxury footwear forecast to see a 3 to 5% decline in 2026 - World Footwear",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNl9BZ3MyRlBxWkNHeDFpRWgySEtzRWkxQ1JNYWV5ZlhYVE9BSGZTSUxkSFVobEJ0QWFvUE1LREVVOTNCVGxUdkJqZXVuUWQybWJQeFI0dEVsNVFQU0Rjd1NmQkVmd21UVHlybVJNWGlCZ1RrbWMwUEtmbzRKbWZNNFFwSjJITzZYYVltMF9RYnAtT1F1VkFYcjBkRHMyM01BekltaQ?oc=5",
+      "source": "World Footwear",
+      "publishedAt": "Mon, 07 Dec 2026 00:00:47 GMT",
+      "description": "Luxury footwear forecast to see a 3 to 5% decline in 2026 World Footwear",
+      "feed": "Google News - luxury business"
     }
   ],
   "fetchWarnings": []
