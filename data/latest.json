@@ -1,25 +1,49 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-07T17:58:52.917Z",
+  "generatedAt": "2026-12-08T09:11:27.413Z",
   "status": "ok",
-  "message": "Found 2 article(s) published on 2026-12-08.",
+  "message": "Found 5 article(s) published on 2026-12-08.",
   "articles": [
     {
-      "title": "Luxury Pillowcases Market Forecast to 2035, Driven by Premium Bedding Demand and Wellness Trends - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOXl5U3Z3cktIQ3dpQUJQYVV6dmRDZ19lUElRYUdXMkREOVpjeGFhV3lKc29SazZLM3dYM21OY1NRTklpZjVlWVNxZjF2cDlfaU9nRUtPemlJeUtjcEZBQ3h3MzdGb1FsNWlXUk5qWUNzQjVmQ3FMbVJIWWdRTWo5QnJBT0dVUDAwdm9LT0wwU2JoYVBtZzJiUWswUFh1M0Q3Q1lHanRTLWNjUGZYeFUzMkVXc1JSTG5DNjhWOGRwaFBCOEk?oc=5",
-      "source": "IndexBox",
-      "publishedAt": "Mon, 07 Dec 2026 17:11:14 GMT",
-      "description": "Luxury Pillowcases Market Forecast to 2035, Driven by Premium Bedding Demand and Wellness Trends IndexBox",
+      "title": "Couture label ArdAzAei launches at Harrods - FashionNetwork - The World's Fashion Business News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa0NvMlFJRHNnM1N5cF9MSm5sNlpoYzNCdVRUUjkzV1lma1dDYjR2Y20yQ1c1Zk12LTZSZ2NEaFNvSXgyc0Z1a2xTU00yellUakdkTUdTbWMyTjJfRklYLWNoN2RfVm1UM1k0Z09tS1duNHE5ZFdrV1pZa0ZFQU8wcjNNT1BZUU5mNG5CMk1LMkU5V2RT?oc=5",
+      "source": "FashionNetwork - The World's Fashion Business News",
+      "publishedAt": "Tue, 08 Dec 2026 08:34:33 GMT",
+      "description": "Couture label ArdAzAei launches at Harrods FashionNetwork - The World's Fashion Business News",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "Zara Founder Overtakes LVMH’s Bernard Arnault as Luxury Demand Weakens - Global Cosmetics News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWmpwaVU2UE1YRVRyUDdWY1VrTkNnNkRLbEE3RHMzdXFSM1ZIWVRLZXZUQUYtOHNxdEFqT3RJY3BZekJocGRRNXRaVWVJMWo4QmVibnk5V0ZpU0ZXWmRSNmFYYkJwcGlidHNZaEJKb2NZMGlDanRrNWw1SjBtMXp3SWs0ei1rdURDSUtrcnRXOVpzZUdBbi0tbnowS19rbUhxelZyNDNzUGx2QQ?oc=5",
+      "source": "Global Cosmetics News",
+      "publishedAt": "Tue, 08 Dec 2026 06:00:29 GMT",
+      "description": "Zara Founder Overtakes LVMH’s Bernard Arnault as Luxury Demand Weakens Global Cosmetics News",
       "feed": "Google News - luxury business"
     },
     {
-      "title": "Manhattan’s Luxury Housing Market Notches Biggest Week in Five Years - Mansion Global",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamZmQUhfSVJKREQxOWVrZ0FYQTFfTGEzM1Jxc0lMaFVPdEowNEczZGFwN294VDRTVmJSY1ZmNnhCNFp0d3l2b2tkeDBVLWUtT1lCWnFURldJT3kxWFB3WkREYWF5dUdvS2FaaFBzUkVaY3R1cGVLOHFhenpVVlpzZXExa2VKbkdISmJEMFF4RFZXaDg0YmpwTWNpQjZFOUdnb1RBaEIyclVlVEVxRFpta3E2ZXZ2Z9IBuwFBVV95cUxPSFdLTnREWG1KZXZFODdHSjVCa0tZWXE1UEM2S2JqRXRhU05RQW1tZDR3RmVmbjJzSVVjbWRiX3JHX3hiZ0c1d0lnajRxZEYyUktId1ZKMF9YOEg5OHRtVm5aTnJKOHFKbHhQSDhhdTNoZGljTUE4UWlHWFVfQzV3SmZzS2tQNU5YS1cwZm4wS1I3bURsR1FvNmxiYjFfRVd0bDA4T3NmZHNnSWVrMk5YYUZxMDhkcGFQSjE4?oc=5",
-      "source": "Mansion Global",
-      "publishedAt": "Mon, 07 Dec 2026 17:08:00 GMT",
-      "description": "Manhattan’s Luxury Housing Market Notches Biggest Week in Five Years Mansion Global",
-      "feed": "Google News - luxury business"
+      "title": "ATEEZ's Choi San to Explain Racism Allegations Over Luxury Fashion Show Outfit - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUUlKME1Xcl96T1c2Zi1MaEFmdnVXRWF2MGxfamI1TmJjV3BWYndVNUxxbzNENE55aFlUakhKRS1HNEdHeTMtV0lTYThpMkdwMEY3M0FtR280NFFPLWhDbzVGSEcwVU12SkNMT1RxWm9DcGdCU2N5aG1ObmtlcEswT0F4SQ?oc=5",
+      "source": "스포츠조선",
+      "publishedAt": "Tue, 08 Dec 2026 05:26:08 GMT",
+      "description": "ATEEZ's Choi San to Explain Racism Allegations Over Luxury Fashion Show Outfit 스포츠조선",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Inside Into Archive: How Kate Mao Built New York’s Most Coveted Destination for Rare Archival Luxury Fashion - Haute Living",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdldpTUdPUzQzZ1dRa09KaXJfamNHU2VoT3dVRXhGSDhseWVPV2doN3F2UDVpc3VfOGVtTVJPUEhxU1RVcHdOczRBcHBlVG1hS0Y4QV9xSG5qT00zRUdPaVZmYlk3eVdiUkxBaVJUU3VGYnZGRnM1MEV0b2R5dUFpam5Fd01lb3NwS04zZTBHbWdBMG52V3JpeDR1TWlITmo0U0h2MUJKRUd0Zw?oc=5",
+      "source": "Haute Living",
+      "publishedAt": "Tue, 08 Dec 2026 03:28:48 GMT",
+      "description": "Inside Into Archive: How Kate Mao Built New York’s Most Coveted Destination for Rare Archival Luxury Fashion Haute Living",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Meet the Woman Giving Fashion’s Greatest Hits a Second Act - Modern Luxury",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2MVdSQy11b0hYYjB3bWVTTEdpc21WcDB2UUp1YkJIZEZvOHJPaXZDeGRGcDNfOEtUU0Z4ZDZJZmtzdGFPRG1GaDNwWS1SN1MwSHN2UGNNV3pCV3Jq?oc=5",
+      "source": "Modern Luxury",
+      "publishedAt": "Mon, 07 Dec 2026 23:46:45 GMT",
+      "description": "Meet the Woman Giving Fashion’s Greatest Hits a Second Act Modern Luxury",
+      "feed": "Google News - luxury fashion"
     }
   ],
   "fetchWarnings": []
