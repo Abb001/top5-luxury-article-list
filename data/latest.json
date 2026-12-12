@@ -1,50 +1,9 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-12T02:00:16.256Z",
-  "status": "ok",
-  "message": "Found 5 article(s) published on 2026-12-12.",
-  "articles": [
-    {
-      "title": "6 ICE: Inside the Jewelry Brand Bringing Hip-Hop-Inspired Luxury To Everyday Style - OK Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYlVjend3WWNPaUlYdW5uM190SWZTWURXbmRSZnhXdTJhN3oydDRXQ3FZU2hzc3dzWEhHY18wVmtFMTVZdGRlX3NHMzloeWgyNVRBTDZ1Wl80R3hReTYtVjlGM25VMlhlSmdsZG5Ob2h0UW5UaDYzNXJ5VjEtLW5JNzVEQ0JrOFczNEVtRDl3dzhYdEY4cEw0R1pBbUJEa3J0RjlIQUZSbm04clE?oc=5",
-      "source": "OK Magazine",
-      "publishedAt": "Fri, 11 Dec 2026 21:25:38 GMT",
-      "description": "6 ICE: Inside the Jewelry Brand Bringing Hip-Hop-Inspired Luxury To Everyday Style OK Magazine",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "Chanel Owners’ Family Office Elevates Scion to President - The Business of Fashion",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVlpdURkRWNzbGp5QUlzeENfVjAxT3lDVG9jaThYcEVldEc1b3gzbFh4c3Q1ajFvRXVpeFZoclp2N2VzV3V3STF3aUUyQnNiWlVLYU9xTXlUXzBJa2ZsWWpoSENkY0hVRjc5Q2ZacG96MUFNd1Fycl9QSEJ0OVM0Vk1KTzZOSU1Vd1RpRnpMZ3ZqakpkYkVwaFl3OE1JQTlCcHZLYw?oc=5",
-      "source": "The Business of Fashion",
-      "publishedAt": "Fri, 11 Dec 2026 21:24:40 GMT",
-      "description": "Chanel Owners’ Family Office Elevates Scion to President The Business of Fashion",
-      "feed": "Google News - luxury business"
-    },
-    {
-      "title": "LVMH’s luxury Cheval Blanc brand is adding a new property in Sardinia - HOTELS Magazine",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLUNyU0hMRDhkT1Y5OVZYR0VsRk04emVVLXZFaE9vSHlsRTMtcExEQkJrbTEwX3V5LTJBS0t1azdINTR0VzA0VFJaZ05GLURSQ2hSaVRhekRnODFMaGVjWlJrQXpyT0RfWDl3dlhqUDc5T0thaTFGV1JUZHNjWE5lQ0V5eURyY0lQckg0UXZhdTI2cFlnWWhmM0NvRnE?oc=5",
-      "source": "HOTELS Magazine",
-      "publishedAt": "Fri, 11 Dec 2026 19:49:36 GMT",
-      "description": "LVMH’s luxury Cheval Blanc brand is adding a new property in Sardinia HOTELS Magazine",
-      "feed": "Google News - luxury business"
-    },
-    {
-      "title": "From Rodeo to Runway: Miu Miu Turns Wrangler's Working-Class Cowboy Jeans Into a Luxury Fashion Statement - Fashion Times UK",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb21zaENHY2J5aTk3MVNheWtHNUN5Y3ZOcFF1aUUxUmF6ZE95VWFfajBxTy1Gai1laW5lQ0hKUm9IQXREUUg1ekRDLU5ldlExMUZRQ1Q5bndROTc0enBBTXljblhXVUpSeVRqODRsdTJTMUpqYkxpMnp1cDkwVlZWSjNpWXlvNnY1?oc=5",
-      "source": "Fashion Times UK",
-      "publishedAt": "Fri, 11 Dec 2026 17:57:30 GMT",
-      "description": "From Rodeo to Runway: Miu Miu Turns Wrangler's Working-Class Cowboy Jeans Into a Luxury Fashion Statement Fashion Times UK",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "Miu Miu Turns Vintage Wrangler Jeans into Luxury Fashion - NEWS.am STYLE",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZVd6OVhnSUhWS3dLc2J3cXQ4d01Ld29lX29SRVA1Z0NNbFV1eUUxd1B6WFZ2RGxrWm52VlRtNGN6TDd2TUxmNHgwdm5PWnVUWTQ0RFRoOWg4Z2x6bk0zdkxwNDNVUDRBNHB0U1c4Nm4yaGFEYzBuTnNaemZzZEVhYVBIdVRoRlh1c3BWbmRsSGpOU1BEN09tS1c4Q2dnOEJM?oc=5",
-      "source": "NEWS.am STYLE",
-      "publishedAt": "Fri, 11 Dec 2026 17:17:00 GMT",
-      "description": "Miu Miu Turns Vintage Wrangler Jeans into Luxury Fashion NEWS.am STYLE",
-      "feed": "Google News - luxury fashion"
-    }
-  ],
+  "generatedAt": "2026-12-12T17:33:41.264Z",
+  "status": "empty",
+  "message": "No articles published on 2026-12-13 were found yet. The scheduled workflow will check again later.",
+  "articles": [],
   "fetchWarnings": []
 }
