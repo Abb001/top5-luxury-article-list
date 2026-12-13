@@ -1,9 +1,50 @@
 {
   "date": "2026-12-13",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-12T17:33:41.264Z",
-  "status": "empty",
-  "message": "No articles published on 2026-12-13 were found yet. The scheduled workflow will check again later.",
-  "articles": [],
+  "generatedAt": "2026-12-13T10:58:52.570Z",
+  "status": "ok",
+  "message": "Found 5 article(s) published on 2026-12-13.",
+  "articles": [
+    {
+      "title": "Characters in 22 Movies and TV Shows Name-Dropped This Luxury Brand—It's Not Gucci or Chanel - Parade Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6MEpieWlYOVBhUkdvcVhWUWdoR2JmYlpDcHdaUXNXSTRjdEpVV1RsQnVJa0lTUDZQOGxVNVZnU2pOTTh5RGkzNEYtZW54RkN6RkZWTVpKb2tfc1VtRGRadmJ0OS1MQXFUQmxMVXFiM2J1NEJPYVg0aDl3?oc=5",
+      "source": "Parade Magazine",
+      "publishedAt": "Sat, 12 Dec 2026 18:30:34 GMT",
+      "description": "Characters in 22 Movies and TV Shows Name-Dropped This Luxury Brand—It's Not Gucci or Chanel Parade Magazine",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Hermès' Craftsmanship-Led Brand Positioning in the Luxury Market - MarkHub24",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSlV3QzljeWVObFAyQkhqdmpDNEs5S1hHdzJuQkdXTW1DS2dCVjg0SlNoSTZWd1NPc0VFMG0zX3A5aFFBbnFDMUZ3cVQ4a1BFLTB2OHZHaGlHX3Fibm1lMFI3OWozbnZIZFRuMjNsWVViX1NldnU5cVlPN0VFV1Q0MkdMMWpRbjdxV2VrZ0hGY0N4UkhhcGM5dExranZOSU1D?oc=5",
+      "source": "MarkHub24",
+      "publishedAt": "Sun, 13 Dec 2026 03:56:14 GMT",
+      "description": "Hermès' Craftsmanship-Led Brand Positioning in the Luxury Market MarkHub24",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Luxury Retail Destinations: LVMH Uses LV The Place Hong Kong to Boost Louis Vuitton Sales… - Trend Hunter",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfT1ZJNHQ3T2Qydi1mUEdPQXFQQzdrZ0lOVV9qVmdCbV9hOVJ6UEdSSUlpcHBDX3FpcF9VR0hOSnl3Qk1qUXpRdThwVHVpYnpzSXNZSG5sd0RnMmUxX05HWlI2dmI0THhOX3llM1B3?oc=5",
+      "source": "Trend Hunter",
+      "publishedAt": "Sat, 12 Dec 2026 23:46:31 GMT",
+      "description": "Luxury Retail Destinations: LVMH Uses LV The Place Hong Kong to Boost Louis Vuitton Sales… Trend Hunter",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Angelina Jolie's Indian Couture Look in Mumbai - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOVJkdHVnTV9pZVo5blNpVUU4YlU0bmtRekM1MkhBdDJoeGppek9Mb3l5Y3k4ZTBYci1rdjNaYTNmbUVnRzJVdmJlZ1hsMnJJUVJ0NTFOd1d3ZEdsQTBEUEc0TWc2OUhpa3NRNjFsWjFRNmhkNXR3N2J0YkQ2OHhXMjZteHpWTmFHSW5EdkxUVUhtOG05dUctMEZrM2JsUDVtdXJfUVpCOTFqQUFiZ1BCU3FDSGZqbjZic3ltYTVxRmxIZw?oc=5",
+      "source": "KarloBag.eu",
+      "publishedAt": "Sun, 13 Dec 2026 08:11:42 GMT",
+      "description": "Angelina Jolie's Indian Couture Look in Mumbai KarloBag.eu",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "Moroccan Rituals Launches Luxury Lip Veil Collection Rooted in Centuries of Moroccan Beauty Traditions - StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQM0F0N204RlNsN1hYOHE3MXgwc29MeHZlRGN2cWJndFZCZnBJMWZEQlUtRjBoR181Q3NuZ1FSdHBpNXRpLWVtdWxGOEZmdjBXUjN5VjhHRzRFQUZVRGRyR0lRNWw3d3BLZTY2cE1kM0ZpSldGbjIxVmFWT0pPUHI4X2RibGg3VmNlRzgwVmQ0STBGOUI1UFY3WjZZcnlNdGltRTlUbDZHc2NSeGF1NTAtY012RDNveWNMX0hXTFZzcG1pZjFpRnNpcE15b0NheWhtZmRUQjZVQlhIdTNRb09uVXg5M3FTZ3JwckNWU0dBSW1mNWM?oc=5",
+      "source": "StreetInsider",
+      "publishedAt": "Sun, 13 Dec 2026 06:00:32 GMT",
+      "description": "Moroccan Rituals Launches Luxury Lip Veil Collection Rooted in Centuries of Moroccan Beauty Traditions StreetInsider",
+      "feed": "Google News - luxury fashion"
+    }
+  ],
   "fetchWarnings": []
 }
