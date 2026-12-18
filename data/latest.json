@@ -1,10 +1,26 @@
 {
   "date": "2026-12-18",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-18T03:24:18.428Z",
+  "generatedAt": "2026-12-18T11:49:25.686Z",
   "status": "ok",
   "message": "Found 5 article(s) published on 2026-12-18.",
   "articles": [
+    {
+      "title": "Zara Overtakes LVMH: How Affordable Fashion Beat Luxury's Biggest Name - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFVLaXVoQ2xZbEE3YjhjUFRWSVg4QVpPQzhheVlueFBXSTlzZ1BlUHhLT29LVVN6aThmZFgzbm1MMGZ3Zjh6dWZYQUdPak81Y3huZngtbVUxLWNHLXppTWM5d3VyRjlHRjNtbjkzNWJVNDJKSlZxZi1nQUVVdnBwajJGaUxIVjFuTXdTX3RDSnMwVXhLYWF5SDFhSnlsbzlJdVp2cC1qTHI1TXNrNGxlSGR1aUhyNDMxb21NZjZsYlJLdFE5dEJ5dXk5aDJIakZGa3ZDalRfYnVZRVU?oc=5",
+      "source": "Business Today",
+      "publishedAt": "Fri, 18 Dec 2026 09:25:02 GMT",
+      "description": "Zara Overtakes LVMH: How Affordable Fashion Beat Luxury's Biggest Name Business Today",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Luxury Briefing: Jewelry’s rise is putting pressure on luxury fashion’s handbag business - Glossy",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTF3aHVqSnZPSnBINmh5TGprNVZNejl0aGV5RVZ3UWlObG9HVnhoR0FTZWd0dGNQTERiMWl0M1BKRHlGR1ozUWlmU2hXc09RQXFfb2ljY29FVFlxTklFNmFoc1JHV3k3Nm9ha0sxSW9TTUg2ZUVHTXVpT0F3Z3puWUtBSVlqcjNkZW1mUmtn?oc=5",
+      "source": "Glossy",
+      "publishedAt": "Fri, 18 Dec 2026 05:01:11 GMT",
+      "description": "Luxury Briefing: Jewelry’s rise is putting pressure on luxury fashion’s handbag business Glossy",
+      "feed": "Google News - luxury fashion"
+    },
     {
       "title": "Rihanna Turns Ordinary Sweatpants Into a $56,570 Luxury Outfit With Gucci Heels and a $46K Louis Vuitton Bag - Fashion Times UK",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NTWk5HMENDaFdLLWRUNHpDNExYcV8yaGZmcXRORk9XQVFrN1pFb0ZVeVNPdFg4N3Q1ZDA4eEpBV0FNSmhRNWZSb3VWS3hBcnQwRHVBTm83aklyMk9PYkEzZG5jSlJpOWpMenZjdTBHUU1WYkpEczJRdWtKQW1qQWZXWldoWEtZMS1jdmhrYnY2Y3AyS3c?oc=5",
@@ -22,27 +38,11 @@
       "feed": "Google News - luxury business"
     },
     {
-      "title": "L'Oréal continues to bridge luxury and beauty worlds by taking Armani stake - FashionNetwork - The World's Fashion Business News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNektBcWlfcnpiX3luMlRmcDVQSXczZ0RsazZDTTdDa2R5LTVJX0paM2k2VVFlWWtUc0NVSXowUS1MMnY3UmcxcGFUMnhNTnAyRmtmd0RraVZoMkFKR2stWG5tQzZIa3YzdlZyeU94YUIwQ0stVE1Jajd4ZXR2ZXBvUU1BV2Nvc3FFWE9GekVxaXNpbDhWTWVQeFRpREJGOUVHMlpkaVNqMXNneGE1Z3VLU1JOQklHWEY3UkVxUzdWSVQ?oc=5",
-      "source": "FashionNetwork - The World's Fashion Business News",
-      "publishedAt": "Thu, 17 Dec 2026 23:05:16 GMT",
-      "description": "L'Oréal continues to bridge luxury and beauty worlds by taking Armani stake FashionNetwork - The World's Fashion Business News",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "Is luxury moving beyond fashion? - Manila Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13NkVSam15UVh4TnptN193STNFcThWTzJwaXpKejJjZ0tkUDV5clVoZFJRdE9KTWlER2VuNUpQQjZoOHNQVlFwak9QNi1QY2I2OFY3UkZFZUk1YWRIVXhzOFJHVXN3Z2duUkxVbg?oc=5",
-      "source": "Manila Bulletin",
-      "publishedAt": "Thu, 17 Dec 2026 16:09:27 GMT",
-      "description": "Is luxury moving beyond fashion? Manila Bulletin",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "ELIE SAAB And BRABUS Bring Fashion And Automotive Craftsmanship Together In A Rare Supercar Collection - Outlook Luxe",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaG93Y2pHTmVOdVNtNGZ0Q0gxczExSkJiYkFjRWxYeEdPR3ZHMzQ4MlZRclJWcDhSc0VPaFQxMEVCUzFINXJHdlA4eWlJUFVzRTRXaENORVMyT21VN2d2eWo2eUE2djNzcnRQampfNFlFS1NiRF95eDkyX0NzQWxfTmZwd1RyN1NxMzc1cll4M0IzNEhYVUN0aEZSVTZhWGFRRjk3V3NzWlkyZUlFNXNCX3g5V0RfLXBPOWNJaGdiWldPM3h1bjFqTW9zN2FMdXJmV21VcW5NWGZyT2hndkN4U9IB7gFBVV95cUxNWnhXY3FSQ1Q1OWRNUmpCVHhQZTJEQzJnT3F1aWVwR3Q5S2YzUi02Y2pqSFktZC0wcERDb0lHeHJPRHJJRWdYd1oyZ3R2WDFFZVdBX3BiZUttOEN5SFR1UWRRaXV5X2Rja2JxWE9xZWNsT0lFdTRfcnkyckdrcmdpNHNRMEs4TkJqT0QzckxLeF9QNzIxUkd1U1lrT2JhZVZvdzM5ZUZlQ0o5VjdRWlFNR3dNVWhCLU9VN09hem5fTUFJUU43SEVpdFd2SVRIOGZpZTRqb0pFVnptNVJvXzlGejlyeDhidzFobWlGaFR3?oc=5",
-      "source": "Outlook Luxe",
-      "publishedAt": "Fri, 18 Dec 2026 01:30:00 GMT",
-      "description": "ELIE SAAB And BRABUS Bring Fashion And Automotive Craftsmanship Together In A Rare Supercar Collection Outlook Luxe",
+      "title": "IKEA Takes Home Organisation To Haute Couture With Its Ridiculously Oversized Puffer Jacket - Fashion Times UK",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORmFidWZaejFkTDNkMmVvVjdNVFNnRHRxWWZwVnJlT0ZJazlRRE5lVTFDMTdMZm94Qk5rQktRQnpUUEhha3BMMTJqQXg0TXo4a2ZncW1DTVYwX2NlVjdQaDctQmk5OWtnSVl3dFRsRkJkRXdJV004bENIUHZRMnY2LTRDZ2NHWEg2SHBNMA?oc=5",
+      "source": "Fashion Times UK",
+      "publishedAt": "Fri, 18 Dec 2026 10:15:15 GMT",
+      "description": "IKEA Takes Home Organisation To Haute Couture With Its Ridiculously Oversized Puffer Jacket Fashion Times UK",
       "feed": "Google News - luxury lifestyle"
     }
   ],
