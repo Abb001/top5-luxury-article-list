@@ -1,48 +1,32 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-18T11:49:25.686Z",
+  "generatedAt": "2026-12-18T17:10:28.900Z",
   "status": "ok",
-  "message": "Found 5 article(s) published on 2026-12-18.",
+  "message": "Found 3 article(s) published on 2026-12-19.",
   "articles": [
     {
-      "title": "Zara Overtakes LVMH: How Affordable Fashion Beat Luxury's Biggest Name - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFVLaXVoQ2xZbEE3YjhjUFRWSVg4QVpPQzhheVlueFBXSTlzZ1BlUHhLT29LVVN6aThmZFgzbm1MMGZ3Zjh6dWZYQUdPak81Y3huZngtbVUxLWNHLXppTWM5d3VyRjlHRjNtbjkzNWJVNDJKSlZxZi1nQUVVdnBwajJGaUxIVjFuTXdTX3RDSnMwVXhLYWF5SDFhSnlsbzlJdVp2cC1qTHI1TXNrNGxlSGR1aUhyNDMxb21NZjZsYlJLdFE5dEJ5dXk5aDJIakZGa3ZDalRfYnVZRVU?oc=5",
-      "source": "Business Today",
-      "publishedAt": "Fri, 18 Dec 2026 09:25:02 GMT",
-      "description": "Zara Overtakes LVMH: How Affordable Fashion Beat Luxury's Biggest Name Business Today",
-      "feed": "Google News - luxury business"
+      "title": "Paris Haute Couture Week Spring/Summer 2027: Official Schedule and Lineup - Oui Speak Fashion",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFlLN0hVcVdtSXYxRzFrSEI2VFh2Q0ZZelJkZVJ4SGlSWlNUUHdwd3dMNUpteXlIekZ1S2stTkZQQUhtM3VrZG04VEhUYzlKMWx2YWphVG5CUUVOMDY1dGhUNWlHWVI3X3otOHl6WXB3TS1zX1U2M2xqU1prWEQyZWRHbmxrTFlDNUxLcUZqWjN0N0JF?oc=5",
+      "source": "Oui Speak Fashion",
+      "publishedAt": "Fri, 18 Dec 2026 16:16:51 GMT",
+      "description": "Paris Haute Couture Week Spring/Summer 2027: Official Schedule and Lineup Oui Speak Fashion",
+      "feed": "Google News - luxury lifestyle"
     },
     {
-      "title": "Luxury Briefing: Jewelry’s rise is putting pressure on luxury fashion’s handbag business - Glossy",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTF3aHVqSnZPSnBINmh5TGprNVZNejl0aGV5RVZ3UWlObG9HVnhoR0FTZWd0dGNQTERiMWl0M1BKRHlGR1ozUWlmU2hXc09RQXFfb2ljY29FVFlxTklFNmFoc1JHV3k3Nm9ha0sxSW9TTUg2ZUVHTXVpT0F3Z3puWUtBSVlqcjNkZW1mUmtn?oc=5",
-      "source": "Glossy",
-      "publishedAt": "Fri, 18 Dec 2026 05:01:11 GMT",
-      "description": "Luxury Briefing: Jewelry’s rise is putting pressure on luxury fashion’s handbag business Glossy",
-      "feed": "Google News - luxury fashion"
+      "title": "Here’s the Paris Haute Couture Week Spring 2027 Provisional Calendar - Fashionista",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY1JNb0NvejlFajFGY2lWSU5CM2VRRURLOEJIc1UzcmxpREVyNFJCWTFGZFU3ekZlOE44UDQ2S0t2LXF4dXhuYlROYlhlbllHclBLdzYxcXc1OGZXU1hETWhjTGp6ejkteEdHUE9JWFVTU1NrUXJyZ3ZnS1VXM2RsMEVYaHI?oc=5",
+      "source": "Fashionista",
+      "publishedAt": "Fri, 18 Dec 2026 16:15:00 GMT",
+      "description": "Here’s the Paris Haute Couture Week Spring 2027 Provisional Calendar Fashionista",
+      "feed": "Google News - luxury lifestyle"
     },
     {
-      "title": "Rihanna Turns Ordinary Sweatpants Into a $56,570 Luxury Outfit With Gucci Heels and a $46K Louis Vuitton Bag - Fashion Times UK",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NTWk5HMENDaFdLLWRUNHpDNExYcV8yaGZmcXRORk9XQVFrN1pFb0ZVeVNPdFg4N3Q1ZDA4eEpBV0FNSmhRNWZSb3VWS3hBcnQwRHVBTm83aklyMk9PYkEzZG5jSlJpOWpMenZjdTBHUU1WYkpEczJRdWtKQW1qQWZXWldoWEtZMS1jdmhrYnY2Y3AyS3c?oc=5",
-      "source": "Fashion Times UK",
-      "publishedAt": "Fri, 18 Dec 2026 01:07:07 GMT",
-      "description": "Rihanna Turns Ordinary Sweatpants Into a $56,570 Luxury Outfit With Gucci Heels and a $46K Louis Vuitton Bag Fashion Times UK",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "Why Vintage Rolex Models Continue to Attract Collectors in a Changing Luxury Watch Market - The Ritz Herald",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0o0U2thVHpKeEVsZWZzcTdQem1LYW9qb1I0X1JwSTlaOENUOFJHSWo0U3l3MDNvenR1Tnc1WmVIR2o0VXdmRWJtekEtRXdjUXJhdDk1U0tNOUQxeGJFM0tqZ2FsU21OM1drVllqUDNmUl9nU2dUZUEzVHBwajY0V3ZHN3dXanJLVFhuelZvbzUxNUY2SWxNYS1Ua180UEYwOW5vMUNRX25kM1JEVW1LbW1ocw?oc=5",
-      "source": "The Ritz Herald",
-      "publishedAt": "Thu, 17 Dec 2026 17:38:10 GMT",
-      "description": "Why Vintage Rolex Models Continue to Attract Collectors in a Changing Luxury Watch Market The Ritz Herald",
-      "feed": "Google News - luxury business"
-    },
-    {
-      "title": "IKEA Takes Home Organisation To Haute Couture With Its Ridiculously Oversized Puffer Jacket - Fashion Times UK",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORmFidWZaejFkTDNkMmVvVjdNVFNnRHRxWWZwVnJlT0ZJazlRRE5lVTFDMTdMZm94Qk5rQktRQnpUUEhha3BMMTJqQXg0TXo4a2ZncW1DTVYwX2NlVjdQaDctQmk5OWtnSVl3dFRsRkJkRXdJV004bENIUHZRMnY2LTRDZ2NHWEg2SHBNMA?oc=5",
-      "source": "Fashion Times UK",
-      "publishedAt": "Fri, 18 Dec 2026 10:15:15 GMT",
-      "description": "IKEA Takes Home Organisation To Haute Couture With Its Ridiculously Oversized Puffer Jacket Fashion Times UK",
+      "title": "A golden touch goes global - Philstar.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWFIblg4N1dhOHlnNHYteFQtdFFjbldFeWhpYnE2YlZmSW9yVFYxQTZfclAwUmZYY25ESFM1Sjk4Q3Z3eHlvWndLWlFZSmdIUnBIM2ZrSHkzdUhTU3NKbkpMd1VDUUNmb1pCNmFEU1lRY1ZTVXNBRHBZUTZoeWtxYTh6U2w?oc=5",
+      "source": "Philstar.com",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "description": "A golden touch goes global Philstar.com",
       "feed": "Google News - luxury lifestyle"
     }
   ],

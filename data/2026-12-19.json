@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Asia/Taipei",
+  "generatedAt": "2026-12-18T17:10:28.900Z",
+  "status": "ok",
+  "message": "Found 3 article(s) published on 2026-12-19.",
+  "articles": [
+    {
+      "title": "Paris Haute Couture Week Spring/Summer 2027: Official Schedule and Lineup - Oui Speak Fashion",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFlLN0hVcVdtSXYxRzFrSEI2VFh2Q0ZZelJkZVJ4SGlSWlNUUHdwd3dMNUpteXlIekZ1S2stTkZQQUhtM3VrZG04VEhUYzlKMWx2YWphVG5CUUVOMDY1dGhUNWlHWVI3X3otOHl6WXB3TS1zX1U2M2xqU1prWEQyZWRHbmxrTFlDNUxLcUZqWjN0N0JF?oc=5",
+      "source": "Oui Speak Fashion",
+      "publishedAt": "Fri, 18 Dec 2026 16:16:51 GMT",
+      "description": "Paris Haute Couture Week Spring/Summer 2027: Official Schedule and Lineup Oui Speak Fashion",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "Here’s the Paris Haute Couture Week Spring 2027 Provisional Calendar - Fashionista",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY1JNb0NvejlFajFGY2lWSU5CM2VRRURLOEJIc1UzcmxpREVyNFJCWTFGZFU3ekZlOE44UDQ2S0t2LXF4dXhuYlROYlhlbllHclBLdzYxcXc1OGZXU1hETWhjTGp6ejkteEdHUE9JWFVTU1NrUXJyZ3ZnS1VXM2RsMEVYaHI?oc=5",
+      "source": "Fashionista",
+      "publishedAt": "Fri, 18 Dec 2026 16:15:00 GMT",
+      "description": "Here’s the Paris Haute Couture Week Spring 2027 Provisional Calendar Fashionista",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "A golden touch goes global - Philstar.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWFIblg4N1dhOHlnNHYteFQtdFFjbldFeWhpYnE2YlZmSW9yVFYxQTZfclAwUmZYY25ESFM1Sjk4Q3Z3eHlvWndLWlFZSmdIUnBIM2ZrSHkzdUhTU3NKbkpMd1VDUUNmb1pCNmFEU1lRY1ZTVXNBRHBZUTZoeWtxYTh6U2w?oc=5",
+      "source": "Philstar.com",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "description": "A golden touch goes global Philstar.com",
+      "feed": "Google News - luxury lifestyle"
+    }
+  ],
+  "fetchWarnings": []
+}
