@@ -1,50 +1,9 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-19T11:16:37.278Z",
-  "status": "ok",
-  "message": "Found 5 article(s) published on 2026-12-19.",
-  "articles": [
-    {
-      "title": "Paris Fashion Week 2027: Hermès, Atelier Versace & Big Debuts | Couture - t2ONLINE",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMHRwNmtOWEdzY2ZxVDg4SkNoWDBzMWtxMzYyY1dEMm9yRlQ5ZWNNaWVsb25LaUlWZzhQQ2VwbE5KSWdUOTVla3ItNmo1c2hCSzVhalNyR0REQlROSk5aZVc4VllqRzAzX01Pc2h2UUVFRHlfWkpjZzJFUzN6bnlpMWg3aVZ2cHlhOV9qMEEzR1d1X0h4cVJpYnBtaGhTdURlaktyUkJwYkV0Qm9VSDVITGxCOVEtUU5PQ2pnanJYMWlSTVpoaVdYX1FQejJwOGY0S3QzVUtNR1hERlFHZFVrUW1peGgzaUVTR2pkZTRGLVVDM29uempBR3djRFNOWFMwTFBWd1kzekdkSjlVS2F0eDZWSXAzQQ?oc=5",
-      "source": "t2ONLINE",
-      "publishedAt": "Sat, 19 Dec 2026 06:26:00 GMT",
-      "description": "Paris Fashion Week 2027: Hermès, Atelier Versace & Big Debuts | Couture t2ONLINE",
-      "feed": "Google News - luxury lifestyle"
-    },
-    {
-      "title": "Hermès, Atelier Versace to feature on January 2027 Paris Haute Couture Week calendar - FashionNetwork India",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVV9XaDRsckpPZmZ0Z0FpUG9YdllWc3VOSE9XQWxoRDcyYU44ZjZ1a0RXT1lfQTNmazlVNU9pdU9RN09nSTQ5NFlkSDh3VUIybUZPWTBLQkptZGd4ZHNMN1FZaTlxUERSNG0xNzZBQTVaNmlFQ3NmNEZvTnpPdk5mVEFZMnRjdWFYQ3ZQazB1d3J1NXlLV1JIU0NCTVdvVDRDVXhyc2dZQ1lSM2pMVVhNTEU4bHEybV9UeGxGZUtNeElXS0NCRVlXdzBSZw?oc=5",
-      "source": "FashionNetwork India",
-      "publishedAt": "Fri, 18 Dec 2026 20:19:06 GMT",
-      "description": "Hermès, Atelier Versace to feature on January 2027 Paris Haute Couture Week calendar FashionNetwork India",
-      "feed": "Google News - luxury lifestyle"
-    },
-    {
-      "title": "Luxury fashion brand Moncler debuts at The Shops at Crystals in Las Vegas - Las Vegas Sun",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjZWOXlMN3p0MmtPTy1tT2NBQk9sR3Y1TDFPRXNTRDFDSzEwNTM2Wmw0aURiRmxFanZiUGU1WEVUWDJfX3JYM2FPVlBicDE2bUJNcFlmcWNLYW1iTEhXdEFicEVqVnFhZk1NTDhQY2VjVld2SWgzMnh5czBRbVZhTzBLbFNJenpZMzZQSHFudnFyT0ZjeGU0?oc=5",
-      "source": "Las Vegas Sun",
-      "publishedAt": "Sat, 19 Dec 2026 10:00:00 GMT",
-      "description": "Luxury fashion brand Moncler debuts at The Shops at Crystals in Las Vegas Las Vegas Sun",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "Luxury with a bitter taste: Kering chief humiliates Gucci staff, blaming them for the brand’s struggles - NEWS.am Style",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XREJUcnRaZmlQRVhmeXR5VEx0c00zRlNBbjl6NElpTFB2MExwZTQ1ZlNrMlMzVlpLS0c3LVMxdUd3Q1dvMGVsdEU0Qi0?oc=5",
-      "source": "NEWS.am Style",
-      "publishedAt": "Sat, 19 Dec 2026 07:43:00 GMT",
-      "description": "Luxury with a bitter taste: Kering chief humiliates Gucci staff, blaming them for the brand’s struggles NEWS.am Style",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "Paris Haute Couture Week Spring/Summer 2027: Official Schedule and Lineup - Oui Speak Fashion",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFlLN0hVcVdtSXYxRzFrSEI2VFh2Q0ZZelJkZVJ4SGlSWlNUUHdwd3dMNUpteXlIekZ1S2stTkZQQUhtM3VrZG04VEhUYzlKMWx2YWphVG5CUUVOMDY1dGhUNWlHWVI3X3otOHl6WXB3TS1zX1U2M2xqU1prWEQyZWRHbmxrTFlDNUxLcUZqWjN0N0JF?oc=5",
-      "source": "Oui Speak Fashion",
-      "publishedAt": "Fri, 18 Dec 2026 16:16:51 GMT",
-      "description": "Paris Haute Couture Week Spring/Summer 2027: Official Schedule and Lineup Oui Speak Fashion",
-      "feed": "Google News - luxury lifestyle"
-    }
-  ],
+  "generatedAt": "2026-12-19T16:18:55.901Z",
+  "status": "empty",
+  "message": "No articles published on 2026-12-20 were found yet. The scheduled workflow will check again later.",
+  "articles": [],
   "fetchWarnings": []
 }
