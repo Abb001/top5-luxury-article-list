@@ -1,10 +1,18 @@
 {
   "date": "2026-12-19",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-18T17:10:28.900Z",
+  "generatedAt": "2026-12-19T03:18:32.004Z",
   "status": "ok",
-  "message": "Found 3 article(s) published on 2026-12-19.",
+  "message": "Found 5 article(s) published on 2026-12-19.",
   "articles": [
+    {
+      "title": "Hermès, Atelier Versace to feature on January 2027 Paris Haute Couture Week calendar - FashionNetwork India",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVV9XaDRsckpPZmZ0Z0FpUG9YdllWc3VOSE9XQWxoRDcyYU44ZjZ1a0RXT1lfQTNmazlVNU9pdU9RN09nSTQ5NFlkSDh3VUIybUZPWTBLQkptZGd4ZHNMN1FZaTlxUERSNG0xNzZBQTVaNmlFQ3NmNEZvTnpPdk5mVEFZMnRjdWFYQ3ZQazB1d3J1NXlLV1JIU0NCTVdvVDRDVXhyc2dZQ1lSM2pMVVhNTEU4bHEybV9UeGxGZUtNeElXS0NCRVlXdzBSZw?oc=5",
+      "source": "FashionNetwork India",
+      "publishedAt": "Fri, 18 Dec 2026 20:19:06 GMT",
+      "description": "Hermès, Atelier Versace to feature on January 2027 Paris Haute Couture Week calendar FashionNetwork India",
+      "feed": "Google News - luxury lifestyle"
+    },
     {
       "title": "Paris Haute Couture Week Spring/Summer 2027: Official Schedule and Lineup - Oui Speak Fashion",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFlLN0hVcVdtSXYxRzFrSEI2VFh2Q0ZZelJkZVJ4SGlSWlNUUHdwd3dMNUpteXlIekZ1S2stTkZQQUhtM3VrZG04VEhUYzlKMWx2YWphVG5CUUVOMDY1dGhUNWlHWVI3X3otOHl6WXB3TS1zX1U2M2xqU1prWEQyZWRHbmxrTFlDNUxLcUZqWjN0N0JF?oc=5",
@@ -22,12 +30,20 @@
       "feed": "Google News - luxury lifestyle"
     },
     {
-      "title": "A golden touch goes global - Philstar.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWFIblg4N1dhOHlnNHYteFQtdFFjbldFeWhpYnE2YlZmSW9yVFYxQTZfclAwUmZYY25ESFM1Sjk4Q3Z3eHlvWndLWlFZSmdIUnBIM2ZrSHkzdUhTU3NKbkpMd1VDUUNmb1pCNmFEU1lRY1ZTVXNBRHBZUTZoeWtxYTh6U2w?oc=5",
-      "source": "Philstar.com",
-      "publishedAt": "Fri, 18 Dec 2026 16:00:00 GMT",
-      "description": "A golden touch goes global Philstar.com",
-      "feed": "Google News - luxury lifestyle"
+      "title": "Ariha Group expects redevelopment and luxury housing to drive residential market in 2027 - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZTNnRHFqMENBTWxyMmlqZ3F0d3hqcWNhTEJVM2NTZmo3d2RQX21EZml4OTAwVjBDaEFNUXBKVUtNR1VQd0hISEJjRlpxZWhQWWRmaktpUGdObWpnMXBUWEtTRG90ZkYwWElhUURUYU9XR1RUbF9QYm1xMHRSdjFyb0Q3TUg2a2ZuWnI2c0VySlcxWFJGU0hJWmRrRE9xVjNlLWVZVXlta1FzTWwweC01OXh4bXh0STNxRHJ2OTNYOU44eERnVllaZjVoWmtmZldWUkExdEJmUQ?oc=5",
+      "source": "PropNewsTime",
+      "publishedAt": "Sat, 19 Dec 2026 02:15:00 GMT",
+      "description": "Ariha Group expects redevelopment and luxury housing to drive residential market in 2027 PropNewsTime",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUm4zV0FrZmlKdk5jOWxuUlQzNXgxdjdrUXZEOVlkclZOTW42eWhWcXc0M1hPRzgzMGU4dXh3NWlzMWJWSVBFTFFqMkRBLU5MM1E0azgzd3N1bEFXZVVjV2NZY2NkUTk3OWRCa1kxWUVRQ2FDSE9yU1VpV0FqRVFUZ1Mzclo3eVVDV0hRV01TdW1PUlZYWDJDUk9lY1Q?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "Sat, 19 Dec 2026 01:07:00 GMT",
+      "description": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls Yahoo Finance",
+      "feed": "Google News - luxury business"
     }
   ],
   "fetchWarnings": []
