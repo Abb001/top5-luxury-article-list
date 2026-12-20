@@ -1,9 +1,42 @@
 {
   "date": "2026-12-20",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-19T16:18:55.901Z",
-  "status": "empty",
-  "message": "No articles published on 2026-12-20 were found yet. The scheduled workflow will check again later.",
-  "articles": [],
+  "generatedAt": "2026-12-20T02:59:25.224Z",
+  "status": "ok",
+  "message": "Found 4 article(s) published on 2026-12-20.",
+  "articles": [
+    {
+      "title": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls - The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNWhZZTAwYkJPRDR6VTNfcVpxQ1VwR1pWNDdCblBfZVBBdW9fMkZSbWJ3bHlZMDJEZGVndkg2NUpvYnNDakN0RkJhSTkxaFBGTTVvaExDMnhaTFE0ODZ0ODg2MnA0MDFJNFdIeTBlSlZzc21QQllxWnRoTmpCWnpiWFRlU0xHV1ZNNU1BREhwYk9ETmFaQ2VhcmFfTHVydUZONndXeGlmU29EMFZwXy1pTGtSM05Hcy04ZDN3V2NnTVJ1Zw?oc=5",
+      "source": "The Straits Times",
+      "publishedAt": "Sun, 20 Dec 2026 01:00:00 GMT",
+      "description": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls The Straits Times",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "EXCLUSIVE: Hermès’ Double Debut, Atelier Versace Among Highlights of January Provisional Schedules - WWD",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWZsNmdlcS1MZERGQ28wOW4ycEY5a1I1MjFlNEZYc3o2ME1oMTR3Q2pvc2dCT1licTBFLS1SdlN3Zlg2aHpNZ05oTXJoWVpSLVItMWlRektFaFVMRTc5UlRxRjdCdks0S1dFNHVYMlZPWGlyX3hHWGVuRmlzeVp6ZDhpTE5ZbjdaQS0tWjNEWFhpblYwcGJjUzI0c3EtejFuVWRTd1p4Q1Z3cE9QRi0wcmZWem14Nk9ZVEE?oc=5",
+      "source": "WWD",
+      "publishedAt": "Sat, 19 Dec 2026 23:49:52 GMT",
+      "description": "EXCLUSIVE: Hermès’ Double Debut, Atelier Versace Among Highlights of January Provisional Schedules WWD",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "Less logo, more meaning: How Gen Z is redefining luxury - Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNWNlSWtpckkyYnlIZm5HUXZlYjc1OUlHblRkMk5ublo5UjVxMXQxNGJ6SVREdTNMQWVTbHVRTUx3cTEwYXVCQnJ0eUJYVmRRaTBYcWM4X2VZRlBXbFh4d3RiWERUVVBUd1NPWHh0amllTXhaRThaY0kzMU9YRUQ3YlBIRmZpQTRtcE9TLURjQzF0d0d4OEREUU9OWjRoS1NGZS1vdzM1YmxhUmdoUXZJODBBUDlxekYzUjZEUmd5di1HbXZZc2VnSVRkQUZhWE5FQkt4cnVKd2NnQQ?oc=5",
+      "source": "Dailyhunt",
+      "publishedAt": "Sat, 19 Dec 2026 23:13:00 GMT",
+      "description": "Less logo, more meaning: How Gen Z is redefining luxury Dailyhunt",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Virgil Abloh: The Codes at The Shed — Tickets and Highlights - Haute Living",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQXFjWnpId3dyUEdZY2hKMTVBZldPRzE5Q1NZWVNLdUp4Qml5NGYtVW5NOWotd2lSSG1RNHRtZUI2eGcwWEJJMmpwQVlsRnI0ZEhZUjE4SkZKQU00bVY4ekp4TEZHS2RDN0V3VTJWS3RLOHpKN2txa3g4MlVBSElneXppRHpZajQ?oc=5",
+      "source": "Haute Living",
+      "publishedAt": "Sat, 19 Dec 2026 18:08:32 GMT",
+      "description": "Virgil Abloh: The Codes at The Shed — Tickets and Highlights Haute Living",
+      "feed": "Google News - luxury lifestyle"
+    }
+  ],
   "fetchWarnings": []
 }
