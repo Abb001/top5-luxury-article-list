@@ -1,41 +1,49 @@
 {
   "date": "2026-12-20",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-20T02:59:25.224Z",
+  "generatedAt": "2026-12-20T09:06:44.442Z",
   "status": "ok",
-  "message": "Found 4 article(s) published on 2026-12-20.",
+  "message": "Found 5 article(s) published on 2026-12-20.",
   "articles": [
     {
-      "title": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls - The Straits Times",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNWhZZTAwYkJPRDR6VTNfcVpxQ1VwR1pWNDdCblBfZVBBdW9fMkZSbWJ3bHlZMDJEZGVndkg2NUpvYnNDakN0RkJhSTkxaFBGTTVvaExDMnhaTFE0ODZ0ODg2MnA0MDFJNFdIeTBlSlZzc21QQllxWnRoTmpCWnpiWFRlU0xHV1ZNNU1BREhwYk9ETmFaQ2VhcmFfTHVydUZONndXeGlmU29EMFZwXy1pTGtSM05Hcy04ZDN3V2NnTVJ1Zw?oc=5",
-      "source": "The Straits Times",
-      "publishedAt": "Sun, 20 Dec 2026 01:00:00 GMT",
-      "description": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls The Straits Times",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "EXCLUSIVE: Hermès’ Double Debut, Atelier Versace Among Highlights of January Provisional Schedules - WWD",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWZsNmdlcS1MZERGQ28wOW4ycEY5a1I1MjFlNEZYc3o2ME1oMTR3Q2pvc2dCT1licTBFLS1SdlN3Zlg2aHpNZ05oTXJoWVpSLVItMWlRektFaFVMRTc5UlRxRjdCdks0S1dFNHVYMlZPWGlyX3hHWGVuRmlzeVp6ZDhpTE5ZbjdaQS0tWjNEWFhpblYwcGJjUzI0c3EtejFuVWRTd1p4Q1Z3cE9QRi0wcmZWem14Nk9ZVEE?oc=5",
-      "source": "WWD",
-      "publishedAt": "Sat, 19 Dec 2026 23:49:52 GMT",
-      "description": "EXCLUSIVE: Hermès’ Double Debut, Atelier Versace Among Highlights of January Provisional Schedules WWD",
+      "title": "Chanel Turns Its Iconic N°5 Bottle Into High Jewelry - www.upscalelivingmag.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlhFMEh4MUR5UU8zMVZyWWt6OHFuQTZOc2V1dlpUbTNaVTc3WE91eThNUEVqdGhVaW5fY3pkOEVQY1JwU3pPTjc0ajlpUHprUm9IVzMzbjlXcm43OFlZVzNJR3pDdVdmVWxsZHB4R3c2MVdmYko3MDlvMzJuS3R3NHU2VFBkQ1RNeDNXOWltTHRYQnFGSmFFNG9MQjUxV0p1SmwySXBrbw?oc=5",
+      "source": "www.upscalelivingmag.com",
+      "publishedAt": "Sun, 20 Dec 2026 04:56:35 GMT",
+      "description": "Chanel Turns Its Iconic N°5 Bottle Into High Jewelry www.upscalelivingmag.com",
       "feed": "Google News - luxury lifestyle"
     },
     {
-      "title": "Less logo, more meaning: How Gen Z is redefining luxury - Dailyhunt",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNWNlSWtpckkyYnlIZm5HUXZlYjc1OUlHblRkMk5ublo5UjVxMXQxNGJ6SVREdTNMQWVTbHVRTUx3cTEwYXVCQnJ0eUJYVmRRaTBYcWM4X2VZRlBXbFh4d3RiWERUVVBUd1NPWHh0amllTXhaRThaY0kzMU9YRUQ3YlBIRmZpQTRtcE9TLURjQzF0d0d4OEREUU9OWjRoS1NGZS1vdzM1YmxhUmdoUXZJODBBUDlxekYzUjZEUmd5di1HbXZZc2VnSVRkQUZhWE5FQkt4cnVKd2NnQQ?oc=5",
-      "source": "Dailyhunt",
-      "publishedAt": "Sat, 19 Dec 2026 23:13:00 GMT",
-      "description": "Less logo, more meaning: How Gen Z is redefining luxury Dailyhunt",
+      "title": "Chinese Naturalized Skater Lin Xiaojun Thrives in Fashion and Advertising - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYXJEZ0dBVm5MVXFtNGMxS1lUMHh5aTFmV2QxNHd5RkFOQTlIMzYzUTRVTTZ1QnJPRE0tdVc5YTBOTVpIYndJSjhhakZoZnhvTkFhRjVYNWQzVERaRVFydGI0X1lHMHF2SlNsSzEtbndRSWJYSlR4WjVSblRuazNwNjdWeUl2QQ?oc=5",
+      "source": "조선일보",
+      "publishedAt": "Sun, 20 Dec 2026 07:15:09 GMT",
+      "description": "Chinese Naturalized Skater Lin Xiaojun Thrives in Fashion and Advertising 조선일보",
       "feed": "Google News - luxury fashion"
     },
     {
-      "title": "Virgil Abloh: The Codes at The Shed — Tickets and Highlights - Haute Living",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQXFjWnpId3dyUEdZY2hKMTVBZldPRzE5Q1NZWVNLdUp4Qml5NGYtVW5NOWotd2lSSG1RNHRtZUI2eGcwWEJJMmpwQVlsRnI0ZEhZUjE4SkZKQU00bVY4ekp4TEZHS2RDN0V3VTJWS3RLOHpKN2txa3g4MlVBSElneXppRHpZajQ?oc=5",
-      "source": "Haute Living",
-      "publishedAt": "Sat, 19 Dec 2026 18:08:32 GMT",
-      "description": "Virgil Abloh: The Codes at The Shed — Tickets and Highlights Haute Living",
-      "feed": "Google News - luxury lifestyle"
+      "title": "Lin Xiaojun lands luxury brand deals after medal-free Olympic return - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UUDlsZEt0MHRTUHU4WG9McVFYa01VM1BlUTNneThISlhWRzlnYmw4Q2MzREttMnRmUmI4MXhVMm1MclJlZlBISVFsSWlDM1ZjOEVTNTlVN0lULXlSclB2emVKWmtWLWNRdWJzQl9WZnFiMkN4bjNsVlZrODFsTTDSAZMBQVVfeXFMT0J6dWs3YU9kcGZUc1Rzd21uWkp5ZXRieXZweWxDc0lqXzVZbjJyNVZJVlh2eHdvOHYwUW5kNUNrRHV5T1kzcWV4R1FBNkt3M0wxNHBaQTcyTkxrVm14b2IwRHVvM01IaTJqSnFmNk4tWVBkVG96bzU2VDJJVWNHQ3pWYzFKLTN5a2dEZ0o4ZHJ1cXE0?oc=5",
+      "source": "Chosunbiz",
+      "publishedAt": "Sun, 20 Dec 2026 07:10:00 GMT",
+      "description": "Lin Xiaojun lands luxury brand deals after medal-free Olympic return Chosunbiz",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Princess Kate & Sophie’s go-to designer shares 6 festive fashion secrets you should know - Daily Express",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd3VJWXZfdGhiUENvRzNPTnY1Z2ZFSWhpOWFWWmxUcjIzMW5tSllfbGRyRnN5ZnBGNjdnMVBnT3lkbmNZVFNDN083dktkblV5eDJCMS1aSGZYZTNGVzg4TnY1a1hSRzNmQlNVNmR3T25BS3BDdWJLUlBabVFDLU9FWUxrakVZS2hDN09nNFJrWVlFRXhPTTJGWG1uc1dLUdIBowFBVV95cUxQRXZCalZ5TkdraFRNOVRFamU5OUJNU1ZCR2I1ZGFxclg1TXRYci1nZ0hscHJ0NWhGZ0pEdXRCWlJ0NFdSRGpVc2h3c2ZVUTFoQ29fclZBZWZEbmp5c2NkX1dVS051RHVFMjFqTGpNbUNNU3RJb2g2WUI1cFpybzVjZHFoN1V3bE41eUVJQmp6WEs0dDdOQ2d6ekplUTJxNXRQRmhR?oc=5",
+      "source": "Daily Express",
+      "publishedAt": "Sun, 20 Dec 2026 07:00:00 GMT",
+      "description": "Princess Kate & Sophie’s go-to designer shares 6 festive fashion secrets you should know Daily Express",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Princess Kate & Sophie's go-to designer shares 6 festive fashion secrets you should know - AOL.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOakJwMnRCME5UZzc2cFZKdngxWGxURTVWbEhoaHpWY1hIZ090d09FYWxwQU1vUkhYbkZnWjNRb2gxRlFrYUlValhfY3RyU1hQMXZ5eFVUNzBFSkJhajNuckswbUJ6V1dGWm9kSmRCUkxZRzdVNDlXa2ZpNlBYdTgtZV9UT0RlMFVrcEtR?oc=5",
+      "source": "AOL.co.uk",
+      "publishedAt": "Sun, 20 Dec 2026 07:00:00 GMT",
+      "description": "Princess Kate & Sophie's go-to designer shares 6 festive fashion secrets you should know AOL.co.uk",
+      "feed": "Google News - luxury fashion"
     }
   ],
   "fetchWarnings": []
