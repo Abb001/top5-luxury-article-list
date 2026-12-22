@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-22T13:14:50.710Z",
+  "generatedAt": "2026-12-22T20:38:06.777Z",
   "status": "ok",
-  "message": "Found 5 article(s) published on 2026-12-22.",
+  "message": "Found 5 article(s) published on 2026-12-23.",
   "articles": [
     {
-      "title": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMjA2RUQ1YUEwOFU0eURNWU9PQ1ZVcTdOMXFFS0dBbG1yS3VFTDRubkFMazYtcHRaVHpOSG5sZFJyV0RUbGVNWmdXN1NOSFc1VlA4QnVablZ4Rzc0ZGpGb1QtbExWSFY4Q2huTUpwcEhMNnI0TXQ3M3lfU3ZjeGJJZ0Q4X0cyb2Q3WTVCVnRkRmcwNlFEZ1hQMFhMb24tUm10N3FMVzlZTm5xeE9zdlVhbldtUUludGVFWE85VTFYaFlZNWc0d1RkUVhESVMwUVo1d0k0YjJEc0RLT2pWLTFHVDBBbjdZaXlEcVQ5ZXE5NUxnZ2dvdXVQWFRJUWY1b2pQTDhFcWdFbDJYNjJTM0E?oc=5",
-      "source": "Sortir à Paris",
-      "publishedAt": "Mon, 21 Dec 2026 16:24:10 GMT",
-      "description": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video Sortir à Paris",
-      "feed": "Google News - luxury lifestyle"
-    },
-    {
-      "title": "Dior Fine Jewelry Editorial - Savoir Flair",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd1pfT3NfUDh4a0xsb1dFQU1TczdGZ2x5SjJYcUtRT0JoZE5jOEUwRV9GdEUxUXA3Sko1clpUTHk0TWREOXJKdjZ6eDRjZDlucXZVaUxZdVBRVk96YUktVHZUOTl3ZEJjV1poV3dPTjJLWHFIbkZkNnQtbEV2LW4zZlpOeG9sei1HM0JicXJ4Smt3ajF6N3pUY0ZRdFFMblBZRDJUd19LcjB1UzVtTG12alh5VTJ5ck0?oc=5",
-      "source": "Savoir Flair",
-      "publishedAt": "Tue, 22 Dec 2026 10:59:43 GMT",
-      "description": "Dior Fine Jewelry Editorial Savoir Flair",
-      "feed": "Google News - luxury lifestyle"
-    },
-    {
-      "title": "Gucci owner Kering takes €1.2 billion hit on Valentino stake as luxury sales remain weak in US, China - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSzJlQk5oWmpWck5yZmtiVWhMM2hGZ0w2eDVJNk1RVTVDb3dOSmFmb3RvaFh5ZFV2M3JZMmVSUDJON3NnbkktdnpnUnNUV2tfZzNTdzZIblBlWVk3dXdSaFBHTUtmS0lHUEM5QVZaSFFpUXN2QXZyYUdTRTFqY0ItSDU2VlNvcjdYZHk2TDBkZ1RvSEdlT1RZYTBiS055aDhOcnc1QmdZNnYyR1RJVDd0dlNEamoyZkJrR0VrN2xnbzVsdGpVWUhpTm1rVVE3X0VJc0pMNUt1TllYVnlNVk50TnJxU3NhNkt6U3BfYWJ5LXBWdlBFV1laSWRDcGFjMUJn0gGGAkFVX3lxTE5ZLWRUUWhpVlhWa1BjUVRvYnVhX2JlTGJoRVUzTWpiWXRwcmVaeTdrWkFuRHlJbk9fRnFGQ2hDQmlGNkpCa3lmZkN5dkd1R25CYnFDNlNiSzVnVkRob3ptUEJ2MmdaQ1RNQTBwQXl2YkpWWm5RRjZiLUh4b2FuQkI4ZkFFUFJ0YnFZTmlKSUlmU01HZlZwck56V1NpbFZncHAwNm1wVURmakZGYmxiN00xRDdOejZkSVlzUndPSFlYckctWUtmMzVlZDhmN2l2M0UxbG1WamMzNURxcnM2OW5pZjVlM19CeXEzb3FydTl5dy1aNDhDMlByTGVsWVZvNmppYkVlWUE?oc=5",
-      "source": "Business Today",
-      "publishedAt": "Tue, 22 Dec 2026 07:33:53 GMT",
-      "description": "Gucci owner Kering takes €1.2 billion hit on Valentino stake as luxury sales remain weak in US, China Business Today",
-      "feed": "Google News - luxury business"
-    },
-    {
-      "title": "South African billionaire’s luxury empire outperforms Louis Vuitton and Gucci as European giants lose $375 billion - Business Insider Africa",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOREZhRlI4RzN6RlluUVM0ZnBGUWZjaW5pZzJnak1RMU9OYmFrdHNld0dzeFdQaDFIa3BLWnpLUWYzTWQtQkY2WXFVREJ5UVZXdkVic0RKWkd0Um1NS0E1SklvaTdHSG81ejZwQkZZckx0NS02alBOZC1kQ1dxR204Q1Q5ejU3Z3dfanpoSy1fb0hDYXVFLWdyNGxicFpGMzd6RVJKT0FXamJCbmpnQ05JMTZWZWU4N1V3c0FFUjkydUltbVUzSElBQmpFbmVXNlduN2c?oc=5",
-      "source": "Business Insider Africa",
-      "publishedAt": "Tue, 22 Dec 2026 07:32:03 GMT",
-      "description": "South African billionaire’s luxury empire outperforms Louis Vuitton and Gucci as European giants lose $375 billion Business Insider Africa",
-      "feed": "Google News - luxury business"
-    },
-    {
-      "title": "Made in China: The homegrown luxury brands taking on Europe’s biggest fashion houses - CNA",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdE5xM0tjMWRIb0diYzl0UlJmdHNVdnl4djVYNWxKN1JPdDJaM2p3TzhHRjlRNi1nNnZfdGVPNmhKR0hscFNIYnV1MnBWNVJhLWZPRndTUDhucjluRjR5Zl94YmhLZ1otQTg5MWRvRVg3aFZ3dElBUTNiOWU2X0t5U19PMVcwQk5CZm83c2xTVm52N184czVzRzhhVi1xdw?oc=5",
-      "source": "CNA",
-      "publishedAt": "Tue, 22 Dec 2026 06:23:50 GMT",
-      "description": "Made in China: The homegrown luxury brands taking on Europe’s biggest fashion houses CNA",
+      "title": "Discover 11 new stores for luxury watches, bridal lehengas, and more - FlipItMoney",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQzVqYzR5bFF3OXlDMzZHb3czZkJMcVhGRWpOUzJpZm00TkFXaUNIZWdycm9OUjdBcHd6MERIU3g2TUY1UlQwZzFTMVZTY0F0NndwMEhXVEt4MHNiZ2ZYT2x4U1dVV01iSGtHVHBINWx4Wm9YdmZrTFQyVm15Nnl5MjgyZ1lPRjU0NDBxUUJuVV9BdXhlbXlheg?oc=5",
+      "source": "FlipItMoney",
+      "publishedAt": "Tue, 22 Dec 2026 18:00:51 GMT",
+      "description": "Discover 11 new stores for luxury watches, bridal lehengas, and more FlipItMoney",
       "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Beckons acquires Churchill Wild, expanding Manitoba's luxury tourism market - Winnipeg Sun",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWnRUbmxjNlVQQWZtNWJ3eTIzbUxWWG5SYkc1RldyRXhyUlJoMjAtUTJlSTY4T2t0MTJMbmVTNnVFU3B6dURQeW5TaUQyYk1nSG1SOWRJVWJjQnJBb2Q1OHJ1ellXZ240ekR1VXhQang5Y2Q2dm1wUTBYa2lOYnhFNzhFelRnbzNha1J0dDlxQklUNjVXNmJBZk9vUm1nWnhNNXg5YlBnYWtWZ0VmNEZyQkQyRVJOdjZUckdVd0VhNG9LeXBHZlo2aVZnYWFicGpuUTRsMWRsSmRJMGJqTHA5OUNNWWVvRnhqWXZxMG10M2wteEtEc1Nibg?oc=5",
+      "source": "Winnipeg Sun",
+      "publishedAt": "Tue, 22 Dec 2026 19:20:00 GMT",
+      "description": "Beckons acquires Churchill Wild, expanding Manitoba's luxury tourism market Winnipeg Sun",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Rolex Cyberattack: What We Know, What Jewelers Can Do - nationaljeweler.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT1h1by1mb24xUTFobkUyRXBRLXU5ZDk3Rzd0MkEzcVdyOUhtLWRseE8yVVg1U0cxVU9pbDU0TUJBWWJyd1RfQlBBZVpsb2RJYUg4eTl2NXpkUVpSbnV3SEJIVUhKaDhJU183blZqR0ZIU0taVFlJcDNRdjNicGRLXzNDQkhZYWVYbEkzN0V4S1FjbFQ3ZFJBa0x3?oc=5",
+      "source": "nationaljeweler.com",
+      "publishedAt": "Tue, 22 Dec 2026 19:04:07 GMT",
+      "description": "Rolex Cyberattack: What We Know, What Jewelers Can Do nationaljeweler.com",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "Zegna Group Brands Guide: ZEGNA, Thom Browne and TOM FORD FASHION Explained [2026 Update] - Oui Speak Fashion",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsdG1zVnZxM0RMcXU0RmU4S3pGdms5dlVjNzNoWjBuNHJhR1RHbmd5WGlQQlphZ0FmZnBLMm9kanZJUEgzV19YY0MzZzlTSGZ0cl9Rd3NkTXhZOHpFdHpXdXFuWQ?oc=5",
+      "source": "Oui Speak Fashion",
+      "publishedAt": "Tue, 22 Dec 2026 18:13:47 GMT",
+      "description": "Zegna Group Brands Guide: ZEGNA, Thom Browne and TOM FORD FASHION Explained [2026 Update] Oui Speak Fashion",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "The Ritz-Carlton to Open a 153-Key Resort in Marrakech by End of 2027 - Oui Speak Fashion",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uTG9NUm1vTlh4bWdBcExZWmhfX2NRRWlLazJmRWJ6TjdVd2VtQlNrR085cklnUC01Q2c0TjY2ODJzYmxsb2RoVE9XOUlSMkE5SFdXVFl5Zy1Fb2FfZ1Z4ZWhMajB1eUVUSWF2b3dnbGw?oc=5",
+      "source": "Oui Speak Fashion",
+      "publishedAt": "Tue, 22 Dec 2026 18:06:32 GMT",
+      "description": "The Ritz-Carlton to Open a 153-Key Resort in Marrakech by End of 2027 Oui Speak Fashion",
+      "feed": "Google News - luxury lifestyle"
     }
   ],
   "fetchWarnings": []
