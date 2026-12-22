@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-21T22:18:35.209Z",
+  "generatedAt": "2026-12-22T04:58:40.328Z",
   "status": "ok",
   "message": "Found 5 article(s) published on 2026-12-22.",
   "articles": [
@@ -12,6 +12,14 @@
       "publishedAt": "Mon, 21 Dec 2026 16:24:10 GMT",
       "description": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video Sortir à Paris",
       "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "Blaming Staff for Gucci’s Poor Sales... Why a Luxury Group CEO Even Brought Up Koreans - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hbm8zcVY3WGFHTVNwcTJtcHVTRERJM0xrNWpKNnVPMTkyamdUZkJCSFNndXZKVWtRalVhakk5R2RmWU4tODdRT0lIc2NwbUk?oc=5",
+      "source": "매일경제",
+      "publishedAt": "Tue, 22 Dec 2026 01:35:20 GMT",
+      "description": "Blaming Staff for Gucci’s Poor Sales... Why a Luxury Group CEO Even Brought Up Koreans 매일경제",
+      "feed": "Google News - luxury business"
     },
     {
       "title": "Dior Opens a Cruise 2027 Pop-Up at Isetan Shinjuku in Tokyo - Oui Speak Fashion",
@@ -35,15 +43,7 @@
       "source": "Oui Speak Fashion",
       "publishedAt": "Mon, 21 Dec 2026 16:29:58 GMT",
       "description": "Hyatt Brings Its First Luxury Hotel in Brazil to São Paulo Oui Speak Fashion",
-      "feed": "Google News - luxury lifestyle"
-    },
-    {
-      "title": "Good Schools and Rising Prices Make Naples, Florida, the Year’s Standout Luxury Market - Mansion Global",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZHhqOVR6Yk1NZXZLNU1ycF95c3ZPQXVLU2QyMFdxeHdCZm04ejE0SEVMc0JkUUJJOHpWY0JwSm5aNDB6YmZoU2tkbXhmZ1VEQ1lGSmZvc1lTU1JSQ1RDVk5NbG9GdjN0amFsb0gtbDZnc09jSUY0ZHNTUmQ3aURWZ3dYcGZBOUR2NFExY0M2TkhjU3hHX3k4bEFhbzd5ZFNsTk9vMWFQODV5Rm1qaHMxUGJUSkY5NVRuUkpFNjJCZ0J5SGZOcmxCWGtKY9IB0AFBVV95cUxOOXA0eWdlN21WSU9zX19DNm9seFNNSkZEUndCSzdLTE5CLTRlYW5qaGphanh3Y0NXMnJTRF9wS3hubElsVHY5RkdWZEx2Y2FoRHB0a3ZkWEYyekpFbjVrZXBJcUc3YlZaLXRIM3dSX0hKQlBtWkFRN2w4Q0V3Zk1VbWVmU0F2NWh6NjB0T2pTVzBodE5sZWlNdThuSkRtbWs3c3Y3ejBkUXB1dFhpRGs1NUpDTnVPVncyYzdDSFcxYUhkWkJkYmM5SjMwdHp2YzFz?oc=5",
-      "source": "Mansion Global",
-      "publishedAt": "Mon, 21 Dec 2026 22:15:00 GMT",
-      "description": "Good Schools and Rising Prices Make Naples, Florida, the Year’s Standout Luxury Market Mansion Global",
-      "feed": "Google News - luxury business"
+      "feed": "Google News - luxury fashion"
     }
   ],
   "fetchWarnings": []
