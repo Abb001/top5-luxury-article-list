@@ -1,10 +1,18 @@
 {
   "date": "2026-12-25",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-25T03:59:28.441Z",
+  "generatedAt": "2026-12-25T12:52:58.521Z",
   "status": "ok",
   "message": "Found 5 article(s) published on 2026-12-25.",
   "articles": [
+    {
+      "title": "Fashion houses are competing to create Christmas animations: Prada receives praise, while Dior faces questions about AI. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbkt5bU14M0JjeTNwXzJHZUZTTmExQTBaTU13SzRGdXJxblpLc2RMcVczUDg2MEN5M3hmR3E1QWlKX2N6S0taZjRVVnNyeS1JNWZudEp3SU5UVzdTV2xmSjFXQ3N1TTVOTHhIS3pVTzRRaExDVFJhaW04VE84Zk9BV284ZmM4aWk1MjF3MVlEdXhnU0w0R24zUG0yb3g0c2U4eHFTQkdtd3U?oc=5",
+      "source": "Vietnam.vn",
+      "publishedAt": "Fri, 25 Dec 2026 11:05:17 GMT",
+      "description": "Fashion houses are competing to create Christmas animations: Prada receives praise, while Dior faces questions about AI. Vietnam.vn",
+      "feed": "Google News - luxury fashion"
+    },
     {
       "title": "Gucci’s Luxury Markups Land in the Legal Spotlight - The Fashion Law",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZHIzUDF3a3pSUHhHT0VHd2JBT1l1Yy1NQTNwRm5MU1ZDdGs1M2d5bTMxUmIzQ25xSi1tUWtPYTJjT0xna1loaDhfcTRDZEtwWWtWQ0doelIyZGZRTVRLSUxGXzZfNmk4blFHREg4ck1kRWZnQkl5MGFDQlp0N2tGcVZJbFEzODdtMjJ3dDRGeXphYXc?oc=5",
@@ -14,36 +22,28 @@
       "feed": "Google News - luxury business"
     },
     {
-      "title": "IHG Acquires Luxury Homestay Platform Plum Guide - Oui Speak Fashion",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WNEp0ZlpLanNTWllLSUgxM2x6bFNhNTNjQUdPU0cxZ0NmTXVQd1BpSEtSV1BKUGdlQkR0NTMwMk1laDl0X2dVVUo5WHZHY0t3TmdwM3pGQng3U1FHNjdqaFR3XzdiT0xpVFhyS3pZSHY2X2NZOWx0ag?oc=5",
-      "source": "Oui Speak Fashion",
-      "publishedAt": "Thu, 24 Dec 2026 19:33:35 GMT",
-      "description": "IHG Acquires Luxury Homestay Platform Plum Guide Oui Speak Fashion",
+      "title": "CEO Talks: How Gucci Westman and David Neville Are Building a Luxury Beauty Brand for the Ages - WWD",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1djY0l0Uk5Bb3Y4UXdVV0o4NFY0YUdZbnJTdmpMWk9BTUhGUm9NS0ZJLWk1ajVDLXdOUkM1NHBwTVQyOWNPLWxUcWZ2YlFMYUlMSThUMjFUR21TZkNvVHhjR3NaMGpGZ25rc2tTbHdLbkV2ZHZiVWoyWUkxTkZLNDdISGNqVXpzZTRpR2hpcTEzQzlwTllxM1hsMnI2eG9sbzV6V0dFSF9rLUZfODY5Q1NKOTc5bnM?oc=5",
+      "source": "WWD",
+      "publishedAt": "Fri, 25 Dec 2026 11:23:49 GMT",
+      "description": "CEO Talks: How Gucci Westman and David Neville Are Building a Luxury Beauty Brand for the Ages WWD",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "From haute couture to jewelry: Vogue Arabia spotlights Krikor Jabotian’s new project - NEWS.am Style",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXOVNtZGd5blVZcnFaa1BNUlBqejBXRHkxY2ZwQjBVZkE3Uzk4aHFrTkZZQ1BLdlpNN1RmSHZtVkJubzZCdThyeGRBbzg?oc=5",
+      "source": "NEWS.am Style",
+      "publishedAt": "Fri, 25 Dec 2026 10:32:00 GMT",
+      "description": "From haute couture to jewelry: Vogue Arabia spotlights Krikor Jabotian’s new project NEWS.am Style",
       "feed": "Google News - luxury lifestyle"
     },
     {
-      "title": "The 7 biggest fashion and luxury business stories of 2026 - Glossy",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMUxoMlpEQ0NUZXhhdXlfSWpDYzA4RV9mRnc4TjlIN3djYXZNYU1mZVI5TnlEN3pFR2h5bkZHTkZ4a2pZS3o1MnFrenh5UHY3bWt4eUNPWUpkSkwyZF8zWVQ3VGxLZkxHbXBoYWNsRHVSN1NGNnpSSU1jQWM5MjVOOXdyOVBCemU4TEE?oc=5",
-      "source": "Glossy",
-      "publishedAt": "Thu, 24 Dec 2026 18:26:39 GMT",
-      "description": "The 7 biggest fashion and luxury business stories of 2026 Glossy",
+      "title": "Exclusive: Emirati Twins Mohammed And Humaid Hadban’s Leap From Luxury Fashion To Beauty - Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOam9pSlFCcVJxdVEyNWZIcW5CdUZ5dU5OclA1bWFCT3FkcmZ4Uy1SWm42SVM1bWpOTkVrV1NpTmRKM3cxVS1WZm9DTDk2TUExa3A0R0MtTk9JOVhfeUg2aWZXSkFZX2o2UEZZY1JRTlFRR3ZCVUQ1bDFqSGFXdF9VSQ?oc=5",
+      "source": "Forbes Middle East",
+      "publishedAt": "Fri, 25 Dec 2026 08:11:24 GMT",
+      "description": "Exclusive: Emirati Twins Mohammed And Humaid Hadban’s Leap From Luxury Fashion To Beauty Forbes Middle East",
       "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "China Has Had Enough of Luxury: Why Louis Vuitton and Gucci Must Rethink Their Strategy - NEWS.am Style",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yVFBtY3ptcHQzVlR5RDhhYWE4eUdPNjd6LWhoQXg4UjlHdTRPbkdHd1BQQWZ2V3ZXRXZRaHdRb1ZQVnFFNVBjaTZ4Vlo?oc=5",
-      "source": "NEWS.am Style",
-      "publishedAt": "Thu, 24 Dec 2026 17:25:00 GMT",
-      "description": "China Has Had Enough of Luxury: Why Louis Vuitton and Gucci Must Rethink Their Strategy NEWS.am Style",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "Luxury Buyers Turn to Gold as European Firms Shed 525 Trillion Won - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfYTBtVFAweFFIUmRwZ1U3NXJXc0UydkxBSko0NFRaRGJ6WXpRTU9wVGR2SnNvWUpFVjRHX3VYVXpzcjBGM3JCUUxKdEpiQ3hZQlE?oc=5",
-      "source": "매일경제",
-      "publishedAt": "Fri, 25 Dec 2026 01:06:42 GMT",
-      "description": "Luxury Buyers Turn to Gold as European Firms Shed 525 Trillion Won 매일경제",
-      "feed": "Google News - luxury business"
     }
   ],
   "fetchWarnings": []
