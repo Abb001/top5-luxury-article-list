@@ -1,10 +1,26 @@
 {
   "date": "2026-12-26",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-25T20:20:28.738Z",
+  "generatedAt": "2026-12-26T03:58:06.503Z",
   "status": "ok",
-  "message": "Found 4 article(s) published on 2026-12-26.",
+  "message": "Found 5 article(s) published on 2026-12-26.",
   "articles": [
+    {
+      "title": "Dior celebrates 80 years of fashion, beauty, and timeless elegance - Manila Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeE5wSDVNSXM3Q2ZNQ1ZOblFLTGxKN1c3WW1ES21JY3hiSUVUSjRPM2lacXpoV3hZazVJNU8yVVo0djhmU2xpT0lXbXBKcXEzMGZJRFI3TU15eWE3c2dPeTZfUkxRclQ5ZHhEX2xDNVJOYmVQUXJCNlpWeU51RDYwMDlIMmhxazNGVkNnbFFkN0Nub1g4d2ZmRA?oc=5",
+      "source": "Manila Bulletin",
+      "publishedAt": "Sat, 26 Dec 2026 02:22:47 GMT",
+      "description": "Dior celebrates 80 years of fashion, beauty, and timeless elegance Manila Bulletin",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "CEO Talks: How Gucci Westman and David Neville Are Building a Luxury Beauty Brand for the Ages - WWD",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1djY0l0Uk5Bb3Y4UXdVV0o4NFY0YUdZbnJTdmpMWk9BTUhGUm9NS0ZJLWk1ajVDLXdOUkM1NHBwTVQyOWNPLWxUcWZ2YlFMYUlMSThUMjFUR21TZkNvVHhjR3NaMGpGZ25rc2tTbHdLbkV2ZHZiVWoyWUkxTkZLNDdISGNqVXpzZTRpR2hpcTEzQzlwTllxM1hsMnI2eG9sbzV6V0dFSF9rLUZfODY5Q1NKOTc5bnM?oc=5",
+      "source": "WWD",
+      "publishedAt": "Fri, 25 Dec 2026 19:23:49 GMT",
+      "description": "CEO Talks: How Gucci Westman and David Neville Are Building a Luxury Beauty Brand for the Ages WWD",
+      "feed": "Google News - luxury fashion"
+    },
     {
       "title": "Vashishtha Luxury Fashion Limited Market Cap – BSE:VASHISHTHA - TradingView",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tU09ZcklwRFBDcUpBZWwwRTF2TmpEd1Z2ZzBCdHlxYTBpSVBtX2ptZV9UWHkwNmF2QzdjMGFzQUVpTkZNZDY2clhBdzQ3SUliVDhUcmQxOW53Q0RjeHM0UTZHQm1ZaWloM2NGN3NMaEt6V0VfXy1Ja1RjV2V5QQ?oc=5",
@@ -28,14 +44,6 @@
       "publishedAt": "Fri, 25 Dec 2026 16:33:00 GMT",
       "description": "Wealthy Texans eye Florida’s luxury real estate market after Democrats seize statewide offices New York Post",
       "feed": "Google News - luxury business"
-    },
-    {
-      "title": "64-Key Cheval Blanc Pitrizza Costa Smeralda Sardinia Opens Summer 2027 - One Mile at a Time",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZGZwbF9xYlgtVXhBTEViTjlxbW01TTJZdTZHdzJhQjItSUwzMTdQV0pSa3JTZlBfSHZNOWF6Z1JCaW02d1VITjV6bFVHQ1ZCcE9fWWtLZVExLU1EajVpNWhlQlRteURxVGJEUko5OG1GM2Q5b1phTE1Bem5hWFdDenBrZWo?oc=5",
-      "source": "One Mile at a Time",
-      "publishedAt": "Fri, 25 Dec 2026 16:15:40 GMT",
-      "description": "64-Key Cheval Blanc Pitrizza Costa Smeralda Sardinia Opens Summer 2027 One Mile at a Time",
-      "feed": "Google News - luxury lifestyle"
     }
   ],
   "fetchWarnings": []
