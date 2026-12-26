@@ -1,48 +1,24 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-26T12:11:00.543Z",
+  "generatedAt": "2026-12-26T19:14:05.478Z",
   "status": "ok",
-  "message": "Found 5 article(s) published on 2026-12-26.",
+  "message": "Found 2 article(s) published on 2026-12-27.",
   "articles": [
     {
-      "title": "Not such a merry Christmas for Louis Vuitton and Gucci as luxury giants lose €350 billion - Knews, Kathimerini",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcEYyRlVMa05OY0lBcjRBV0ZCeW5QX1Y0QkRUREozNnZhNHBCVFU5M2ZOUEgxaVlrVG1YVXBvSDBoWmVERUtfWkN2VHN2OThVVG5SU0FCeTJScTEyRElJcXV5UE1wREd6Y2szRkUtMXEzVFAzQnpUYVBxODcwMFlpMUN2Mnh2U2hCNF9xZzRqelpCU1V0LTRETXdGWGlSeWZSUlBjNGxHZkNUdEVhLXhuZmtBaWZncEk0MHJ5WEVlNDJRYk0tWW9Xb1QzdVFhN2hFTVcyVw?oc=5",
-      "source": "Knews, Kathimerini",
-      "publishedAt": "Sat, 26 Dec 2026 07:01:15 GMT",
-      "description": "Not such a merry Christmas for Louis Vuitton and Gucci as luxury giants lose €350 billion Knews, Kathimerini",
-      "feed": "Google News - luxury business"
-    },
-    {
-      "title": "CEO Talks: How Gucci Westman and David Neville Are Building a Luxury Beauty Brand for the Ages - WWD",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1djY0l0Uk5Bb3Y4UXdVV0o4NFY0YUdZbnJTdmpMWk9BTUhGUm9NS0ZJLWk1ajVDLXdOUkM1NHBwTVQyOWNPLWxUcWZ2YlFMYUlMSThUMjFUR21TZkNvVHhjR3NaMGpGZ25rc2tTbHdLbkV2ZHZiVWoyWUkxTkZLNDdISGNqVXpzZTRpR2hpcTEzQzlwTllxM1hsMnI2eG9sbzV6V0dFSF9rLUZfODY5Q1NKOTc5bnM?oc=5",
-      "source": "WWD",
-      "publishedAt": "Sat, 26 Dec 2026 06:25:44 GMT",
-      "description": "CEO Talks: How Gucci Westman and David Neville Are Building a Luxury Beauty Brand for the Ages WWD",
+      "title": "Supreme's Luxury Fashion Collaborations, Ranked - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWTFDbGJmZGYtWVJIcUMyTkdpNlFsMDV5dU8zc2FDTXJMNTlGajQyaFJfYlVPUkFXa3REdGRLdHk4VUxPNlQxWDVmcldUTGVtWGJPZDNRNVFsRWRIVWlkUTRZVGgwRHhoQ1N6bHpsQ2xLSVFzUkNtVlZzcHNiZGEzQ1lQRFBRWHNaQ2FOb01tOWdKdW01NV9odl8yRUQwSmNTaHBoMktnRXZnaHViYnpFTTlwcXYxaUZUc3lGS0ZULS0?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "Sat, 26 Dec 2026 16:33:57 GMT",
+      "description": "Supreme's Luxury Fashion Collaborations, Ranked Yahoo",
       "feed": "Google News - luxury fashion"
     },
     {
-      "title": "Dior celebrates 80 years of fashion, beauty, and timeless elegance - Manila Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeE5wSDVNSXM3Q2ZNQ1ZOblFLTGxKN1c3WW1ES21JY3hiSUVUSjRPM2lacXpoV3hZazVJNU8yVVo0djhmU2xpT0lXbXBKcXEzMGZJRFI3TU15eWE3c2dPeTZfUkxRclQ5ZHhEX2xDNVJOYmVQUXJCNlpWeU51RDYwMDlIMmhxazNGVkNnbFFkN0Nub1g4d2ZmRA?oc=5",
-      "source": "Manila Bulletin",
-      "publishedAt": "Sat, 26 Dec 2026 02:22:47 GMT",
-      "description": "Dior celebrates 80 years of fashion, beauty, and timeless elegance Manila Bulletin",
-      "feed": "Google News - luxury lifestyle"
-    },
-    {
-      "title": "Vashishtha Luxury Fashion Limited Market Cap – BSE:VASHISHTHA - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tU09ZcklwRFBDcUpBZWwwRTF2TmpEd1Z2ZzBCdHlxYTBpSVBtX2ptZV9UWHkwNmF2QzdjMGFzQUVpTkZNZDY2clhBdzQ3SUliVDhUcmQxOW53Q0RjeHM0UTZHQm1ZaWloM2NGN3NMaEt6V0VfXy1Ja1RjV2V5QQ?oc=5",
-      "source": "TradingView",
-      "publishedAt": "Fri, 25 Dec 2026 17:58:23 GMT",
-      "description": "Vashishtha Luxury Fashion Limited Market Cap – BSE:VASHISHTHA TradingView",
-      "feed": "Google News - luxury business"
-    },
-    {
-      "title": "Trevor O’Sullivan: Cork's luxury market is booming thanks to overseas buyers - Irish Examiner",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02VUFNYzk4NTB6XzczWGdhY2VRSkU2b1F3Tzc4Q1RBeVo1aVVuQkRfZ0NWNk1tWm1hRGJ5NkpMRU9yQURMemJnWlBsMFBLRFVhU21OT0g4dWJTZlZldDhycmpXSmF4RjBjbGczMHJPUE82cjcwWEpF?oc=5",
-      "source": "Irish Examiner",
-      "publishedAt": "Sat, 26 Dec 2026 06:58:00 GMT",
-      "description": "Trevor O’Sullivan: Cork's luxury market is booming thanks to overseas buyers Irish Examiner",
+      "title": "Las Vegas luxury home sales outpace overall market | New Homes | Homes - Las Vegas Review-Journal",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQNWdHVDg2X181WUZKSW01Nnl1WnBHY2kwMWFmM0p1TERWdXJpYVpxZ05NNnpCc1FuWkI1SWtsY3NjdkQ2VWoyZGZzUVhRLTR3Y1dSVm50aWVvVUpMc3ZKbHFlaFZEaEE0VllpNHJSZ01wbGQ4ZnNjeWY0c0lTRk1aRDk2Z3ozUktMTGlUX1dTeE5xLUlsMHM5MHltNWVjUmJvVWp2MVZFVmZTSzRib2xpUWpWODU4UmxBM3c2QXNCYkJ5OUZlNmNvdVZxQ2FxOVlUV2wzX3hIemJRam1hSE1kaXhoR0F1aXdCV3drR1hFMmc1ZEFlTGk4NlV6SUxsZW5kMzNrNFJ2OXA2dXNMZGFaVEhwNEtxUFBqN0RUQUtCN3BIVWpCRVlNSjFnWEhPbkdobG8zd0tkb2ZPVm1iRTF1WWU2Rm5ZOUpNbWlxcllIdnV1LU92OVE?oc=5",
+      "source": "Las Vegas Review-Journal",
+      "publishedAt": "Sat, 26 Dec 2026 16:29:00 GMT",
+      "description": "Las Vegas luxury home sales outpace overall market | New Homes | Homes Las Vegas Review-Journal",
       "feed": "Google News - luxury business"
     }
   ],

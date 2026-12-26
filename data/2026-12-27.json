@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-27",
+  "timezone": "Asia/Taipei",
+  "generatedAt": "2026-12-26T19:14:05.478Z",
+  "status": "ok",
+  "message": "Found 2 article(s) published on 2026-12-27.",
+  "articles": [
+    {
+      "title": "Supreme's Luxury Fashion Collaborations, Ranked - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWTFDbGJmZGYtWVJIcUMyTkdpNlFsMDV5dU8zc2FDTXJMNTlGajQyaFJfYlVPUkFXa3REdGRLdHk4VUxPNlQxWDVmcldUTGVtWGJPZDNRNVFsRWRIVWlkUTRZVGgwRHhoQ1N6bHpsQ2xLSVFzUkNtVlZzcHNiZGEzQ1lQRFBRWHNaQ2FOb01tOWdKdW01NV9odl8yRUQwSmNTaHBoMktnRXZnaHViYnpFTTlwcXYxaUZUc3lGS0ZULS0?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "Sat, 26 Dec 2026 16:33:57 GMT",
+      "description": "Supreme's Luxury Fashion Collaborations, Ranked Yahoo",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Las Vegas luxury home sales outpace overall market | New Homes | Homes - Las Vegas Review-Journal",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQNWdHVDg2X181WUZKSW01Nnl1WnBHY2kwMWFmM0p1TERWdXJpYVpxZ05NNnpCc1FuWkI1SWtsY3NjdkQ2VWoyZGZzUVhRLTR3Y1dSVm50aWVvVUpMc3ZKbHFlaFZEaEE0VllpNHJSZ01wbGQ4ZnNjeWY0c0lTRk1aRDk2Z3ozUktMTGlUX1dTeE5xLUlsMHM5MHltNWVjUmJvVWp2MVZFVmZTSzRib2xpUWpWODU4UmxBM3c2QXNCYkJ5OUZlNmNvdVZxQ2FxOVlUV2wzX3hIemJRam1hSE1kaXhoR0F1aXdCV3drR1hFMmc1ZEFlTGk4NlV6SUxsZW5kMzNrNFJ2OXA2dXNMZGFaVEhwNEtxUFBqN0RUQUtCN3BIVWpCRVlNSjFnWEhPbkdobG8zd0tkb2ZPVm1iRTF1WWU2Rm5ZOUpNbWlxcllIdnV1LU92OVE?oc=5",
+      "source": "Las Vegas Review-Journal",
+      "publishedAt": "Sat, 26 Dec 2026 16:29:00 GMT",
+      "description": "Las Vegas luxury home sales outpace overall market | New Homes | Homes Las Vegas Review-Journal",
+      "feed": "Google News - luxury business"
+    }
+  ],
+  "fetchWarnings": []
+}
