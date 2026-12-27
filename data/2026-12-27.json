@@ -1,10 +1,34 @@
 {
   "date": "2026-12-27",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-26T19:14:05.478Z",
+  "generatedAt": "2026-12-27T03:40:24.430Z",
   "status": "ok",
-  "message": "Found 2 article(s) published on 2026-12-27.",
+  "message": "Found 5 article(s) published on 2026-12-27.",
   "articles": [
+    {
+      "title": "[Luxury World] Even Hermes and Louis Vuitton Aren't Immune... Crisis Hits the \"Luxury Empire,\" Long Seen as an Impregnable Fortress - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qWXl1Y1hMY0RFUmpHRzlJempPc2F6Q0h6ajFNNnh2a3NQemZUUWRoLUp2SFZPVDVKckpETDZDQ0NOYV83OXNmXzJuREc5S2xXQms1d2dFTnNQWF9oUFBvdTZVUkM?oc=5",
+      "source": "아시아경제",
+      "publishedAt": "Sun, 27 Dec 2026 00:35:00 GMT",
+      "description": "[Luxury World] Even Hermes and Louis Vuitton Aren't Immune... Crisis Hits the \"Luxury Empire,\" Long Seen as an Impregnable Fortress 아시아경제",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "AMIRI - California Luxury Fashion - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE85TnRyRjdkUGJSRzV1NkdyazRiVjJTenNRY05wYXZNSGo5d201M091SUM3TXZzcnB5ZTlJcllR?oc=5",
+      "source": "yespress.io",
+      "publishedAt": "Sat, 26 Dec 2026 23:58:46 GMT",
+      "description": "AMIRI - California Luxury Fashion yespress.io",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Alexander Wang - Downtown luxury fashion - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9UdnNrdjdNU2N2OGp0WVhVb0JKdFVyZVYxbzNLSEs2QTNLMmFzQzdXQWRLVjB3bTNfZ3Y0Sm1CX2JWT1hHdUF6WnJB?oc=5",
+      "source": "yespress.io",
+      "publishedAt": "Sat, 26 Dec 2026 23:22:41 GMT",
+      "description": "Alexander Wang - Downtown luxury fashion yespress.io",
+      "feed": "Google News - luxury fashion"
+    },
     {
       "title": "Supreme's Luxury Fashion Collaborations, Ranked - Yahoo",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWTFDbGJmZGYtWVJIcUMyTkdpNlFsMDV5dU8zc2FDTXJMNTlGajQyaFJfYlVPUkFXa3REdGRLdHk4VUxPNlQxWDVmcldUTGVtWGJPZDNRNVFsRWRIVWlkUTRZVGgwRHhoQ1N6bHpsQ2xLSVFzUkNtVlZzcHNiZGEzQ1lQRFBRWHNaQ2FOb01tOWdKdW01NV9odl8yRUQwSmNTaHBoMktnRXZnaHViYnpFTTlwcXYxaUZUc3lGS0ZULS0?oc=5",
@@ -14,12 +38,12 @@
       "feed": "Google News - luxury fashion"
     },
     {
-      "title": "Las Vegas luxury home sales outpace overall market | New Homes | Homes - Las Vegas Review-Journal",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQNWdHVDg2X181WUZKSW01Nnl1WnBHY2kwMWFmM0p1TERWdXJpYVpxZ05NNnpCc1FuWkI1SWtsY3NjdkQ2VWoyZGZzUVhRLTR3Y1dSVm50aWVvVUpMc3ZKbHFlaFZEaEE0VllpNHJSZ01wbGQ4ZnNjeWY0c0lTRk1aRDk2Z3ozUktMTGlUX1dTeE5xLUlsMHM5MHltNWVjUmJvVWp2MVZFVmZTSzRib2xpUWpWODU4UmxBM3c2QXNCYkJ5OUZlNmNvdVZxQ2FxOVlUV2wzX3hIemJRam1hSE1kaXhoR0F1aXdCV3drR1hFMmc1ZEFlTGk4NlV6SUxsZW5kMzNrNFJ2OXA2dXNMZGFaVEhwNEtxUFBqN0RUQUtCN3BIVWpCRVlNSjFnWEhPbkdobG8zd0tkb2ZPVm1iRTF1WWU2Rm5ZOUpNbWlxcllIdnV1LU92OVE?oc=5",
-      "source": "Las Vegas Review-Journal",
-      "publishedAt": "Sat, 26 Dec 2026 16:29:00 GMT",
-      "description": "Las Vegas luxury home sales outpace overall market | New Homes | Homes Las Vegas Review-Journal",
-      "feed": "Google News - luxury business"
+      "title": "Bode - Fashion with a history - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1EWVlMMVR5c082X2lJcTQ3RExLeUFyRmZxdDMyZ0lXNGx0bWUzSUFnekZPeko0b2tBeGJRUQ?oc=5",
+      "source": "yespress.io",
+      "publishedAt": "Sat, 26 Dec 2026 23:36:44 GMT",
+      "description": "Bode - Fashion with a history yespress.io",
+      "feed": "Google News - luxury fashion"
     }
   ],
   "fetchWarnings": []
