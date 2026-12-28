@@ -1,7 +1,7 @@
 {
   "date": "2026-06-12",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-28T04:01:40.148Z",
+  "generatedAt": "2026-12-28T15:13:32.904Z",
   "status": "ok",
   "message": "Found 1 article(s) published on 2026-06-12.",
   "articles": [
@@ -15,6 +15,8 @@
     }
   ],
   "fetchWarnings": [
-    "Error: Google News - luxury lifestyle failed: 429 Too Many Requests"
+    "Error: Google News - luxury fashion failed: 503 Service Unavailable",
+    "Error: Google News - luxury business failed: 503 Service Unavailable",
+    "Error: Google News - luxury lifestyle failed: 503 Service Unavailable"
   ]
 }
