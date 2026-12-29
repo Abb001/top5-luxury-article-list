@@ -1,13 +1,52 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-28T15:13:32.907Z",
-  "status": "empty",
-  "message": "No articles published on 2026-12-28 were found yet. The scheduled workflow will check again later.",
-  "articles": [],
+  "generatedAt": "2026-12-29T05:25:09.976Z",
+  "status": "ok",
+  "message": "Found 5 article(s) published on 2026-12-29.",
+  "articles": [
+    {
+      "title": "LVMH Watch Week 2027: Japan’s Most Extraordinary Luxury Hotels That Redefine Hospitality - Outlook Luxe",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM3dBX29RZHlVdU5PMDJ3Qlh6N05wOVZoNlVhOTZPbVdZN1BSN3Vsd21POE1EVWxIUXkxVlpEaFFvU21qUG1PS0p6eWcyVHVkZm05enVmaTJOVFg3V0ZSaUNLX0kzdW9tSmRzWWd1OXY5eHRkcHZRWGIzMVI1c3ljSUx1bXRIWXBYQ2VHcHVDNTJjVkJRRUtFNnYzTUpfbVo4STNLeG5mZWRxZERzM3N4dkFiRmJjWkNxNWJMajZKSnV1c3E0MGVxVjRqb0xraE960gHeAUFVX3lxTE1jWE52NkY0UnpvTjY4aE9OZW1TU1pfSmRlZ2FwdlpldC1pUDV5R1BPek5sajR5dVA5eUtNU1pUVS16Q2pfYjFBWXpwY21iN0tmYnR2aDBOcEMxdV9PcmxXRFFRQ3hBUTVWdjVJa253MmpPTmFNTW5SYzNyUzF5bjViM0xlYW5fZHFXbzBSaEFhT0NCUlJkSjVUdUpGb2oyUU03OC1tMnJzb1ZyOHZ4Z2pYanQ2M2lsRW1QS2kyejZDeG42YnJFdVpURWRtekVNNkY5alFCUF83bzY5OEpaZw?oc=5",
+      "source": "Outlook Luxe",
+      "publishedAt": "Tue, 29 Dec 2026 01:34:00 GMT",
+      "description": "LVMH Watch Week 2027: Japan’s Most Extraordinary Luxury Hotels That Redefine Hospitality Outlook Luxe",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "CEO Talks: How Gucci Westman and David Neville Are Building a Luxury Beauty Brand for the Ages - WWD",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1djY0l0Uk5Bb3Y4UXdVV0o4NFY0YUdZbnJTdmpMWk9BTUhGUm9NS0ZJLWk1ajVDLXdOUkM1NHBwTVQyOWNPLWxUcWZ2YlFMYUlMSThUMjFUR21TZkNvVHhjR3NaMGpGZ25rc2tTbHdLbkV2ZHZiVWoyWUkxTkZLNDdISGNqVXpzZTRpR2hpcTEzQzlwTllxM1hsMnI2eG9sbzV6V0dFSF9rLUZfODY5Q1NKOTc5bnM?oc=5",
+      "source": "WWD",
+      "publishedAt": "Mon, 28 Dec 2026 21:23:52 GMT",
+      "description": "CEO Talks: How Gucci Westman and David Neville Are Building a Luxury Beauty Brand for the Ages WWD",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Landmark Centurion Project to Add 196 Market-Rate Luxury Apts. in Pennsauken Redevelopment - NJ PEN",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlpQSzVucXVzSEdpMU00RlprNl9TMlJ0ejF4Wll0LTRwTXZrYXVVWWZQV3l2cE1aYWxTTS1feVU2ZmhSd2tEZWJHRy0tbkk2Z0JrdDVfNkZOWkJEM0YyWWpRUXJEWjNZMzRxTkg5Q0gycFoyb05iX3lDTHdaUVlDSUFwMjMwNGFLdmVYSVBwRnJPQjVrRmduUTZ5Y2NlTzZtT19lRFpoT1FaVkZ0Vmt1S2lR?oc=5",
+      "source": "NJ PEN",
+      "publishedAt": "Mon, 28 Dec 2026 22:58:24 GMT",
+      "description": "Landmark Centurion Project to Add 196 Market-Rate Luxury Apts. in Pennsauken Redevelopment NJ PEN",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Denza Z9 GT a ‘wake-up call’ for luxury - Carsales",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeHpjM2ppbnZSYTJVNGliZFJXcFg3Wlo5c1hPSjdNZ3ptMXpQcUg3VXpKX1N1S1c2bDMzV3VESXpteVFoZWg5aTBLZmREV20zbWVyakRxbU1oMWpQUC1pd3llZGxEd0hoaDlURzR5NlhIaG9DdFFldmYxQldqVXpvaFFPT1pKejgwaFRXcmZodTcyU3dFRkE?oc=5",
+      "source": "Carsales",
+      "publishedAt": "Mon, 28 Dec 2026 22:02:03 GMT",
+      "description": "Denza Z9 GT a ‘wake-up call’ for luxury Carsales",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Manhattan’s Luxury Market Posts Strong Holiday Week - Mansion Global",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0xqcmY3eGc5aWFnbkczbDV2dERaZWRtSjhzbWJmNGtncTk1VXdnejBpSERYSXliUFdkU2pPcjItRkdLWTV1RXBrZ1M2cFd4VFl1MXl2YmRuY1Vlc1RtMFJtUW9WNE13ZTFBNVJEMlFvcWw2UENrZDVMaVo1YkFQM2hmSHZRVEFKSFdvWUVUMmlpc185Z29KU1VDaGfSAaIBQVVfeXFMUGVmaVN5TXd5dS1LTzFjTmNYakpwZEc0S3RnUlgxYWxKSS1VQjlTenVfUEpxWF8tTWVpa2k1Yi1BV1B2al9WNW9ORHhLQnpmZXdSYkEtOUZqOS15TUdES2lteE5CMmc0bDU3bzZTcHBzVkVqclZMVzk5aV9hN29XVnNGUG9EVDJWYkxOWnh6UWhsUUNfaER4NDR5X1VUT3kxSUt3?oc=5",
+      "source": "Mansion Global",
+      "publishedAt": "Mon, 28 Dec 2026 19:47:00 GMT",
+      "description": "Manhattan’s Luxury Market Posts Strong Holiday Week Mansion Global",
+      "feed": "Google News - luxury business"
+    }
+  ],
   "fetchWarnings": [
-    "Error: Google News - luxury fashion failed: 503 Service Unavailable",
-    "Error: Google News - luxury business failed: 503 Service Unavailable",
-    "Error: Google News - luxury lifestyle failed: 503 Service Unavailable"
+    "Error: Google News - luxury lifestyle failed: 429 Too Many Requests"
   ]
 }
