@@ -1,13 +1,50 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-31T13:43:14.839Z",
-  "status": "empty",
-  "message": "No articles published on 2026-12-31 were found yet. The scheduled workflow will check again later.",
-  "articles": [],
-  "fetchWarnings": [
-    "Error: Google News - luxury fashion failed: 503 Service Unavailable",
-    "Error: Google News - luxury business failed: 503 Service Unavailable",
-    "Error: Google News - luxury lifestyle failed: 503 Service Unavailable"
-  ]
+  "generatedAt": "2026-12-31T21:08:30.194Z",
+  "status": "ok",
+  "message": "Found 5 article(s) published on 2027-01-01.",
+  "articles": [
+    {
+      "title": "Haute Couture Moments of 2026: Dior, Chanel and Fendi - Haute Living",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHUEJRZDlZcXNSZk9vVUgzMm5SZ0V3Z0dXb05qOW9lRzNfYUVsd1lsc1haSDBHWDVYbGtEX2JMSHA2M042a0JseHBQOHJTak51akNXc09hRHRnTkJualZ0Sm85Y2FYS0I3ZE9CTmo1UmlqOU1lNEVHNA?oc=5",
+      "source": "Haute Living",
+      "publishedAt": "Thu, 31 Dec 2026 18:09:55 GMT",
+      "description": "Haute Couture Moments of 2026: Dior, Chanel and Fendi Haute Living",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "LVMH Watch Week 2027: How Japanese Architecture Is Redefining Contemporary Luxury - Outlook Luxe",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ0hMRWdHelpkZVBBaWdVTVB4Q0FsRUdIWmU4YURpdjJObWFBeWNxMllmU3pvLVd6WUtMX2pydzB3Q05oTU1rTXI4TXg2RXFRbkdqcThuckUzS3pLZENtX2R1X09kR21yMEh5SWtJQzYtYkhyTllZcUt1cUtKQWx3RG41Z0FCUE1LaU56MFdlWGprOUhnblRBMkhhUnJBRDE2VlJjRFIxbmVGZmtwSWtjb2JwdTJTWGJwa2pEcUw3cndDZldLa3lqa0swSE5vcTjSAdwBQVVfeXFMT185LUl1VG9wUC00U3k4WE5SVEQ5anBOaG44Tk5kWnJISFBNeVNUdkpRUnF5dDd2Z3FadjB6SjJScXZveE9GR0xiVS13RjdqQzdtX29oSGhRLTJ1Qkh2MnZTUzhMZi1oVW1zbzdmNTY4N01GN0JUX253Z2VWaEdWejN4cGR2cjBQbVhqazRud1hCdDJkV3R6Zjk5cm1MdXpXT25XVThncFhOZE5HZXJwQnFuVVlyV2ViQkJHR2dybU55Nkl1S1VEaHR5eEpQRm5pREJCWkxRSGE2V2JHSw?oc=5",
+      "source": "Outlook Luxe",
+      "publishedAt": "Thu, 31 Dec 2026 17:43:00 GMT",
+      "description": "LVMH Watch Week 2027: How Japanese Architecture Is Redefining Contemporary Luxury Outlook Luxe",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Gucci admits to discarding 157,000 unsold luxury items - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZDV3emp2NkhpbUJ2ZS1RVjJ1NnBYc0JGS3NDckxoYzJNc1ZNZl9jS3NuVzdLcmFGMzFObFlaVEVRTUF4SmE2cVMwNm1ldVB2NXIxMElTb2JPdG1zVDNxeGF3NlJiZDJHWVdIRUNpSjBrU0lSMHVqbk43N1Jid29JbTNGVklsVjJfZVRDck1CMzBRQ1pqZExMR0pCakt0X0tOOUE3SjFTZw?oc=5",
+      "source": "The Independent",
+      "publishedAt": "Thu, 31 Dec 2026 19:33:00 GMT",
+      "description": "Gucci admits to discarding 157,000 unsold luxury items The Independent",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Do other luxury brands destroy unsold stock? What Burberry, Chanel and Kering have done - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1J6eFZjTHZPQURnSE9lYi03RHo4RDdyN2tZQVlhS2N3MlIwVjlpb08zeU9lTnFqWWNnMUV2cEM1cjV4QXZXVTFQYTlwWmpqMGI1bUtQWkViRHVaY2YxRVpVOEUwOWdmT1RjOUNrZ3RPZG8yOVNPTHhCYTVLSVhmUFB1VXBxN2NuVFJRc3hweXpIeEF3WTBpWUF2ZWlpOGF0bDdyNHlkMVZHRFU?oc=5",
+      "source": "Nacionale",
+      "publishedAt": "Thu, 31 Dec 2026 19:32:34 GMT",
+      "description": "Do other luxury brands destroy unsold stock? What Burberry, Chanel and Kering have done Nacionale",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Gucci CEO apologizes after calling luxury shoppers 'crazy' and saying they were milked ‘like cows’ - The American Bazaar",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQejJEQWZJdkxkblZ6TjE0Zm1Sd040OXR5WHgyRHMwZENfTnNPeVM3Xzh4M184WjgxV0w4QW56UXJVRTdBOHhqMTl1bmFsaXhoWm10UGp5bHp6dTB1WXM0a3dNaDZERVprMXppbjFmdnE2MThJTWpZcmlxQUtDajJlbG9vSVpOS0dDT2RyWGZnbFVuc0sweVdqOVRwYVZpRzkwb0NVcTBmb0dRTmNk?oc=5",
+      "source": "The American Bazaar",
+      "publishedAt": "Thu, 31 Dec 2026 19:18:32 GMT",
+      "description": "Gucci CEO apologizes after calling luxury shoppers 'crazy' and saying they were milked ‘like cows’ The American Bazaar",
+      "feed": "Google News - luxury business"
+    }
+  ],
+  "fetchWarnings": []
 }
