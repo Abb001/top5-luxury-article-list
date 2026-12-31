@@ -1,52 +1,13 @@
 {
   "date": "2026-12-31",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2026-12-31T04:31:44.125Z",
-  "status": "ok",
-  "message": "Found 5 article(s) published on 2026-12-31.",
-  "articles": [
-    {
-      "title": "'Milk them like cows': Gucci pays for fashion faux pas - The Singleton Argus",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLWJCYlE3WE9yek4za1BheldWSWlKeHhxZjVFQzl4MTEwSkFBQUpSNG02dVpIaklJT0c0RXVsX1FMRjhjUUQtc3czZWRuWXY2R193Q3lNaG9aaHMzdXM0LWp6d1FpT0IwQnNiRHZGc1Z4N2ZXWGxKR3VmVTNodlEwZXpfNmxRMjczSVROWHlEQnF1cnVubGpENnFsWmJsTnJOV3c?oc=5",
-      "source": "The Singleton Argus",
-      "publishedAt": "Wed, 30 Dec 2026 18:37:38 GMT",
-      "description": "'Milk them like cows': Gucci pays for fashion faux pas The Singleton Argus",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "Manish Malhotra is Paris-bound again! Indian designer returns to Haute Couture Week with his Spring Summer 2027 showcase - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQSTJRbldadXlYaDlUeUlMNE93ZktCMDJaZTVoa05pTm1mUlNHbXpfZkxLREt4LTBQaHVfaUhUVHprMTdYNG9sbHlnQ0lSX1lJaVEyc2FreVdMdVFfUVVnMmN2Q25jcHA1a0xURlNFcksxaVE0WHZ6YmhYQ0xyVjlmT0xtTENBdFVUd3o4X01lQTh0alE3a2x6NmJIcjlpanI3VUNDam14b1JmcEpXSUg4bTB0ZEJIVUZqWnozSlNnUFhqeTNDR1o1LWhValRlTllILW05RVFGZGlDcWhhU29UT1BrLUYzdjB1LUMwU2pQd04xQWd6NTJRamI1RVNIcGlRQkIxbDdGUHlxUVF5OVpqemJ2Rlg1OFRYaFE5LV9Qb1hISV9HSGFtb191c1PSAbQCQVVfeXFMTl94RUdHSHQyYnZTTkU1dnlzXzJDUzhBR0pRYU51STR2TjdpM0pESGFoaW5RMFQ1bksxZ1ZFTG5ZdGlGa1NqQ3FnY0JLc3laX3Uza28yTHVTXy0xd2V1VjhMYzFYUVctZHlYZEJRdmhCaXFQVjZJZ3VXbF9lTHRGSVZvVXVTcFg3MjE5ZHM1a2RNOUlUS2VkUFQ4ME80WHJoX0FCSXB2NjVDZUhNZXJSSzZlZnBhb0d5WTJkbnF4ZkR5MGVmenk4aExaNkdpVzBHWEJWVm5WcHh4NzJkRHVVU3FFMDhKNFJwT1R0WURZTjc5VE1INWVNWms3ZHFHQmhxZFc3WV9LdWdPQTVjQnl2b2JtcXF6amVxcHlnWjdiR1V4U01ZMFJCRGpNdldqbXlZaXQ1Wlo?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "Thu, 31 Dec 2026 00:30:00 GMT",
-      "description": "Manish Malhotra is Paris-bound again! Indian designer returns to Haute Couture Week with his Spring Summer 2027 showcase The Times of India",
-      "feed": "Google News - luxury lifestyle"
-    },
-    {
-      "title": "Explosive leaked videos from CEO of iconic fashion brand - The Nightly",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM25NVWJmMHdReVlseDZldmUxX2ZmR0g0bmtXcDB0WmZzNFdGSzNTbHdpYkplUUtNYnYxa3RHVS1mM09MN1pxNnBWZzNoZm50YzJsZlhlcDhuVVBQU2pycDRqQktnaEJYbnBtUmZvY25vRTVWcEM4dTNuNnFhajJ0UDQtRmpVSWtPSVRhd1doWTZ0WnFfNS03QzR0LXZ1QQ?oc=5",
-      "source": "The Nightly",
-      "publishedAt": "Wed, 30 Dec 2026 22:02:02 GMT",
-      "description": "Explosive leaked videos from CEO of iconic fashion brand The Nightly",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "Inside Bünyamin Aydın’s ‘From Earth to Sky’: How Apple’s iPad Pro is transforming high-end fashion design - MacDailyNews",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM2EwNVN4VjR3S3ZJOVBtd0ZLTmJqNlV3Sno0Y3RJYVc0ZTlBTGU1TDhVMnZWMlZZNmhUSkNUaGE4QTU5VTRsSjdrRk8xRnl1OWxUYVVvQm5ULWtycGFWY0I5dHB0anc3X09lN1hBMTZTSnBMSGJ1QVBOWHltZjhocnNaTDc3anVrNW9DeTlGOU1wVF9tZ2FaZXZUTXpENEVreWZ6QnJBLVdBYnB4N1ZmUTBFY2pTb3B0YUxuODRFdlFFOWtjLWdHbkJjN2JUQUkzQlg40gHYAUFVX3lxTFBvanE1Q243UW9hR19tckxuOUN1OTRhcGNGQ1hwa0MxOVlVYTJVQzRxdWdnSVQyRnpTZkFDdTc5MlpESXhwNEZfc3lKVVJVakxvU0xMVlBOZXZTS25nekFkVjRvU0pYR0NjWEdwSHFocERpRFc0b2o0eXd3VDF3OTFIQlVPTEoyclBsa0x1S0x4d2tqTTBsUjJ1TWpJMkNzTlNId3k3VWJJUUloakZrUi11VzdGd05XdDZpdTNtMzRyOTNJeTdRYUdDUFI3UnJXYzFwQ1kxc3kwSw?oc=5",
-      "source": "MacDailyNews",
-      "publishedAt": "Wed, 30 Dec 2026 22:00:20 GMT",
-      "description": "Inside Bünyamin Aydın’s ‘From Earth to Sky’: How Apple’s iPad Pro is transforming high-end fashion design MacDailyNews",
-      "feed": "Google News - luxury fashion"
-    },
-    {
-      "title": "The 5 Best Cartier Boutiques in Paris - Pursuitist",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tQXVmYktoVERUVkhTRUZmclY4cl85X2JQdUdGUWlCVmMtV28zLU9NdFRwRjRSUzhQTkwtUmRDcUxCZVA0YTNfSF84T0VKM2VkWXhScTlhUUxmS29yd3BFZUxn?oc=5",
-      "source": "Pursuitist",
-      "publishedAt": "Wed, 30 Dec 2026 19:52:24 GMT",
-      "description": "The 5 Best Cartier Boutiques in Paris Pursuitist",
-      "feed": "Google News - luxury lifestyle"
-    }
-  ],
+  "generatedAt": "2026-12-31T13:43:14.839Z",
+  "status": "empty",
+  "message": "No articles published on 2026-12-31 were found yet. The scheduled workflow will check again later.",
+  "articles": [],
   "fetchWarnings": [
-    "Error: Google News - luxury business failed: 429 Too Many Requests"
+    "Error: Google News - luxury fashion failed: 503 Service Unavailable",
+    "Error: Google News - luxury business failed: 503 Service Unavailable",
+    "Error: Google News - luxury lifestyle failed: 503 Service Unavailable"
   ]
 }
