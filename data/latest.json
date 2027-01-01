@@ -1,50 +1,36 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2027-01-01T14:15:23.688Z",
+  "generatedAt": "2027-01-01T21:31:16.494Z",
   "status": "ok",
-  "message": "Found 5 article(s) published on 2027-01-01.",
+  "message": "Found 3 article(s) published on 2027-01-02.",
   "articles": [
     {
-      "title": "Haute Couture Moments of 2026: Dior, Chanel and Fendi - Haute Living",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHUEJRZDlZcXNSZk9vVUgzMm5SZ0V3Z0dXb05qOW9lRzNfYUVsd1lsc1haSDBHWDVYbGtEX2JMSHA2M042a0JseHBQOHJTak51akNXc09hRHRnTkJualZ0Sm85Y2FYS0I3ZE9CTmo1UmlqOU1lNEVHNA?oc=5",
-      "source": "Haute Living",
-      "publishedAt": "Thu, 31 Dec 2026 18:09:55 GMT",
-      "description": "Haute Couture Moments of 2026: Dior, Chanel and Fendi Haute Living",
-      "feed": "Google News - luxury lifestyle"
-    },
-    {
-      "title": "LVMH Watch Week 2027: How Japanese Architecture Is Redefining Contemporary Luxury - Outlook Luxe",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ0hMRWdHelpkZVBBaWdVTVB4Q0FsRUdIWmU4YURpdjJObWFBeWNxMllmU3pvLVd6WUtMX2pydzB3Q05oTU1rTXI4TXg2RXFRbkdqcThuckUzS3pLZENtX2R1X09kR21yMEh5SWtJQzYtYkhyTllZcUt1cUtKQWx3RG41Z0FCUE1LaU56MFdlWGprOUhnblRBMkhhUnJBRDE2VlJjRFIxbmVGZmtwSWtjb2JwdTJTWGJwa2pEcUw3cndDZldLa3lqa0swSE5vcTjSAdwBQVVfeXFMT185LUl1VG9wUC00U3k4WE5SVEQ5anBOaG44Tk5kWnJISFBNeVNUdkpRUnF5dDd2Z3FadjB6SjJScXZveE9GR0xiVS13RjdqQzdtX29oSGhRLTJ1Qkh2MnZTUzhMZi1oVW1zbzdmNTY4N01GN0JUX253Z2VWaEdWejN4cGR2cjBQbVhqazRud1hCdDJkV3R6Zjk5cm1MdXpXT25XVThncFhOZE5HZXJwQnFuVVlyV2ViQkJHR2dybU55Nkl1S1VEaHR5eEpQRm5pREJCWkxRSGE2V2JHSw?oc=5",
-      "source": "Outlook Luxe",
-      "publishedAt": "Thu, 31 Dec 2026 17:43:00 GMT",
-      "description": "LVMH Watch Week 2027: How Japanese Architecture Is Redefining Contemporary Luxury Outlook Luxe",
-      "feed": "Google News - luxury business"
-    },
-    {
-      "title": "Ralph Lauren, Dior and Gucci: The Fashion House Restaurants Worth Booking - Haute Living",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnN5ZDVmRTE1NUZxRmFLeTEtWmp4RDhJSjVuRS1Db1NGZTYydGVURjlGTWl2Zk5jaWxoMlZyVnpDVTBfakxPWWlHcW10Q1Z4bnFteW5BaTY2SHpOcHBPSml0NEpBRkhUcWFUWDh1UklQRjRacEVNWm9lREt2emJsaWZyWGJQU0stdkY0TTlDNUxfcFMwZWg1eU16TU1pM1BCM3ZRTkkxSGx3Q2VfcW5LNQ?oc=5",
-      "source": "Haute Living",
-      "publishedAt": "Thu, 31 Dec 2026 16:06:08 GMT",
-      "description": "Ralph Lauren, Dior and Gucci: The Fashion House Restaurants Worth Booking Haute Living",
-      "feed": "Google News - luxury lifestyle"
-    },
-    {
-      "title": "The 2027 Luxury Calendar: Dates to Know, From Paris Couture to Art Basel Miami Beach - Haute Living",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnlZSkVxTkc5dVhuZE9kTzUwWDJkLXBYVlJEekVhRVlNWllaYW9qRGZXSWxseG5Sa21BRFk5V3JuX3ZWUk9peDJyQUN3c1I3MUFDd0VCSk00dXppWVNGcVIycWRhY1FmeFBvTE9pdTl1YTlUdVdsT1lTQzEwSXprcGFOT0pEaFpiVFFhbGFZYjVyZ3M2Z1RPNHBqZDg4OW1rYmRlbGZpYTVpcWd1cVFWd0hGY3pyelRFUmlOaG1HNA?oc=5",
-      "source": "Haute Living",
-      "publishedAt": "Fri, 01 Jan 2027 14:06:42 GMT",
-      "description": "The 2027 Luxury Calendar: Dates to Know, From Paris Couture to Art Basel Miami Beach Haute Living",
-      "feed": "Google News - luxury lifestyle"
-    },
-    {
-      "title": "When we’re finally told our love for luxury brands is foolishness—what the Gucci controversy teaches us - The Zimbabwean",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX0YwbE1nczZZZjVWbjkwMnJiSlRqZnhQZzg4djlnU05wN1h1TXU0T1FOSUFITHpzWFE1MTJTbjdvY0FpaVY2a0hEYVhDc05qSGhCX3V4OUJJYWUzRkxSa1R3Q3VoMmQ3YjdXSk84cURPdGhQTDNTdVlGQThacFJOazlXc0FMaHFDOXl4WkIwV2ExajRtOGxhb0J0OHRaQTZ6aUZpUy14eENQQUEycVlvcWd1SWtzZnVzTi15bFRTeGJfdzFlQzJQalV1U0ZNcUxDMFA4UExjWQ?oc=5",
-      "source": "The Zimbabwean",
-      "publishedAt": "Fri, 01 Jan 2027 13:22:00 GMT",
-      "description": "When we’re finally told our love for luxury brands is foolishness—what the Gucci controversy teaches us The Zimbabwean",
+      "title": "Aryna Sabalenka becomes Gucci's brand ambassador: How the world No. 1's luxury fashion partnership expand - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNLXN3eXVDbUNXbjBSOVpjV2kzZlVYWlZKbUFqNklVbEtfc2FweTFobUlwcDBwdS01bk5sam80bG54VzVTUVR4QUdJeWlaaVJxT2pXRGc4anMzUjNham9SNnhSTXpSUEtkSDdoWWZKb0x2QXBuVnVBZERXVVRMVXhkVnczZFJybDdUaW9RNXlVSVc5V1JBZUlQSzRnVlE3R3paWkE4Q3VUbDM4S0NrQlVLek1yY29fWFpHaV9iZVViaGxBdTNiYWdFVENpUFJfTUlpdkRxMTBfWFVtREZXMERMVjVNVHg2eTFHMC0wS2s5aVB6cXp1UFFfWnFqR3FyOENqNkdXYXpNNzVMRmZTV1BURDFYNEtOWHRnRXE1bjh6ZGY4VDJZMENaTXdRVUZ4N0ZiN1hDb2kwUHUwSW4zdHdEekxR0gHHAkFVX3lxTE5HT0tPcTRXZGdfTk9Nb21pNjNhUHNHTUhoZE9ESE9PeWRSNlliWEdiWERuZHR2c0YyeEdRRzRNbFFuLVV5c2RCVlZlM0RtM190TVg3NU1FY0V0T21FTWxocTByYmJWT3h4NUNXcm5BOTYzcEdRZFBTQUhkaUp5MVUxSjF0OWVRaXRTN3o5TFp6TW15WUVQY0JRTDdmNGhSVVRkVmtBa1dSYzJHaDdDemJ5dTVRTTVYTDBBdlhVTjlPTU1uTFFDTU5wUVNwNjFtSThXUndGUllyRXp0a0lES2ZfMVpJaTlhMlVad19tU2pWVmZSRDByMXViTmp6Wl9EQ1BQZ3FaczhzdHAyOUtXVUtDcmxFZ05DVFBINW81VXFXSW9kNDMzNEg0TnBxd3RwZ29GRk9jY1ZMM3puSzRGN0JrVEMxbXpMbw?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "Fri, 01 Jan 2027 17:00:00 GMT",
+      "description": "Aryna Sabalenka becomes Gucci's brand ambassador: How the world No. 1's luxury fashion partnership expand The Times of India",
       "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Dior Spa New York: Haute Couture Facial, Treatments and Prices - Pursuitist",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZdlloSVZGQ3FHcUZOWW9VS1lPbm1UWk5sbmhUQkxJeVFRSGduODFpSlg4UkJ2eTN0UThhZXNia1B5UWZlNzZJZElIOFRBcE8zN05Z?oc=5",
+      "source": "Pursuitist",
+      "publishedAt": "Fri, 01 Jan 2027 20:37:57 GMT",
+      "description": "Dior Spa New York: Haute Couture Facial, Treatments and Prices Pursuitist",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "Elie Saab’s First Hotel In The Swiss Alps Brings Haute Couture To Hospitality - Outlook Luxe",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ091c1VXQUtiWDE3Y0phV1hsZjNmSVNMbTdqUlVnSU5BV3hWbUZDdEEyRWx2cVM4RmZpcHNfQlpFU0dzRC1IY2lfTUhCVTJNM0stMVRKNDhaWEpUbHlWUV9jMnFGMUJad2p5NFJHS01Mcm95WG9QMDFIWTZPM1M3YkRPNGtpTU5KUHZRckZEY3RpbHVnWFJlbEI5c2F1eU1mMVZ1Y2hsY0h1cUp4UzByNng4dDkzVEExeDA2Z19qcjB0MWNlODV4V9IB1gFBVV95cUxNTVR3cEIwVmhqNDRVYkxaUE9PZnZmZDU0WkE3cklFRmUwWDJmQzRzeG1JM3ZDTjRoOExvbkxoTHBHeU81Z1VSX2ZMTFlwYWpnekpNa1N0UkVzZmtGMTUtRFBRQjZZbGtua1BGY19VS2JrWUN1WGlWdWZkbUVYcFYxbVh6dmpGY3hwTW9aOHJVRXkwTTBMLWwyajFjcjQ2SUV0NmtUdGQ2dmZhZ0U0MTFBN2lWcWpwVkZZTFRJX3pJVEllSWF4eUpHWXlsc21HTXpTdWUzRlln?oc=5",
+      "source": "Outlook Luxe",
+      "publishedAt": "Fri, 01 Jan 2027 18:23:00 GMT",
+      "description": "Elie Saab’s First Hotel In The Swiss Alps Brings Haute Couture To Hospitality Outlook Luxe",
+      "feed": "Google News - luxury lifestyle"
     }
   ],
-  "fetchWarnings": []
+  "fetchWarnings": [
+    "Error: Google News - luxury business failed: 429 Too Many Requests"
+  ]
 }

@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-02",
+  "timezone": "Asia/Taipei",
+  "generatedAt": "2027-01-01T21:31:16.494Z",
+  "status": "ok",
+  "message": "Found 3 article(s) published on 2027-01-02.",
+  "articles": [
+    {
+      "title": "Aryna Sabalenka becomes Gucci's brand ambassador: How the world No. 1's luxury fashion partnership expand - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNLXN3eXVDbUNXbjBSOVpjV2kzZlVYWlZKbUFqNklVbEtfc2FweTFobUlwcDBwdS01bk5sam80bG54VzVTUVR4QUdJeWlaaVJxT2pXRGc4anMzUjNham9SNnhSTXpSUEtkSDdoWWZKb0x2QXBuVnVBZERXVVRMVXhkVnczZFJybDdUaW9RNXlVSVc5V1JBZUlQSzRnVlE3R3paWkE4Q3VUbDM4S0NrQlVLek1yY29fWFpHaV9iZVViaGxBdTNiYWdFVENpUFJfTUlpdkRxMTBfWFVtREZXMERMVjVNVHg2eTFHMC0wS2s5aVB6cXp1UFFfWnFqR3FyOENqNkdXYXpNNzVMRmZTV1BURDFYNEtOWHRnRXE1bjh6ZGY4VDJZMENaTXdRVUZ4N0ZiN1hDb2kwUHUwSW4zdHdEekxR0gHHAkFVX3lxTE5HT0tPcTRXZGdfTk9Nb21pNjNhUHNHTUhoZE9ESE9PeWRSNlliWEdiWERuZHR2c0YyeEdRRzRNbFFuLVV5c2RCVlZlM0RtM190TVg3NU1FY0V0T21FTWxocTByYmJWT3h4NUNXcm5BOTYzcEdRZFBTQUhkaUp5MVUxSjF0OWVRaXRTN3o5TFp6TW15WUVQY0JRTDdmNGhSVVRkVmtBa1dSYzJHaDdDemJ5dTVRTTVYTDBBdlhVTjlPTU1uTFFDTU5wUVNwNjFtSThXUndGUllyRXp0a0lES2ZfMVpJaTlhMlVad19tU2pWVmZSRDByMXViTmp6Wl9EQ1BQZ3FaczhzdHAyOUtXVUtDcmxFZ05DVFBINW81VXFXSW9kNDMzNEg0TnBxd3RwZ29GRk9jY1ZMM3puSzRGN0JrVEMxbXpMbw?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "Fri, 01 Jan 2027 17:00:00 GMT",
+      "description": "Aryna Sabalenka becomes Gucci's brand ambassador: How the world No. 1's luxury fashion partnership expand The Times of India",
+      "feed": "Google News - luxury fashion"
+    },
+    {
+      "title": "Dior Spa New York: Haute Couture Facial, Treatments and Prices - Pursuitist",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZdlloSVZGQ3FHcUZOWW9VS1lPbm1UWk5sbmhUQkxJeVFRSGduODFpSlg4UkJ2eTN0UThhZXNia1B5UWZlNzZJZElIOFRBcE8zN05Z?oc=5",
+      "source": "Pursuitist",
+      "publishedAt": "Fri, 01 Jan 2027 20:37:57 GMT",
+      "description": "Dior Spa New York: Haute Couture Facial, Treatments and Prices Pursuitist",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
+      "title": "Elie Saab’s First Hotel In The Swiss Alps Brings Haute Couture To Hospitality - Outlook Luxe",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ091c1VXQUtiWDE3Y0phV1hsZjNmSVNMbTdqUlVnSU5BV3hWbUZDdEEyRWx2cVM4RmZpcHNfQlpFU0dzRC1IY2lfTUhCVTJNM0stMVRKNDhaWEpUbHlWUV9jMnFGMUJad2p5NFJHS01Mcm95WG9QMDFIWTZPM1M3YkRPNGtpTU5KUHZRckZEY3RpbHVnWFJlbEI5c2F1eU1mMVZ1Y2hsY0h1cUp4UzByNng4dDkzVEExeDA2Z19qcjB0MWNlODV4V9IB1gFBVV95cUxNTVR3cEIwVmhqNDRVYkxaUE9PZnZmZDU0WkE3cklFRmUwWDJmQzRzeG1JM3ZDTjRoOExvbkxoTHBHeU81Z1VSX2ZMTFlwYWpnekpNa1N0UkVzZmtGMTUtRFBRQjZZbGtua1BGY19VS2JrWUN1WGlWdWZkbUVYcFYxbVh6dmpGY3hwTW9aOHJVRXkwTTBMLWwyajFjcjQ2SUV0NmtUdGQ2dmZhZ0U0MTFBN2lWcWpwVkZZTFRJX3pJVEllSWF4eUpHWXlsc21HTXpTdWUzRlln?oc=5",
+      "source": "Outlook Luxe",
+      "publishedAt": "Fri, 01 Jan 2027 18:23:00 GMT",
+      "description": "Elie Saab’s First Hotel In The Swiss Alps Brings Haute Couture To Hospitality Outlook Luxe",
+      "feed": "Google News - luxury lifestyle"
+    }
+  ],
+  "fetchWarnings": [
+    "Error: Google News - luxury business failed: 429 Too Many Requests"
+  ]
+}
