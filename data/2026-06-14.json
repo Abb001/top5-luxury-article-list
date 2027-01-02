@@ -1,7 +1,7 @@
 {
   "date": "2026-06-14",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2027-01-01T21:31:16.479Z",
+  "generatedAt": "2027-01-02T04:15:27.775Z",
   "status": "ok",
   "message": "Found 1 article(s) published on 2026-06-14.",
   "articles": [
@@ -14,7 +14,5 @@
       "feed": "Google News - luxury fashion"
     }
   ],
-  "fetchWarnings": [
-    "Error: Google News - luxury business failed: 429 Too Many Requests"
-  ]
+  "fetchWarnings": []
 }

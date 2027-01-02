@@ -1,9 +1,9 @@
 {
   "date": "2027-01-02",
   "timezone": "Asia/Taipei",
-  "generatedAt": "2027-01-01T21:31:16.494Z",
+  "generatedAt": "2027-01-02T04:15:27.817Z",
   "status": "ok",
-  "message": "Found 3 article(s) published on 2027-01-02.",
+  "message": "Found 5 article(s) published on 2027-01-02.",
   "articles": [
     {
       "title": "Aryna Sabalenka becomes Gucci's brand ambassador: How the world No. 1's luxury fashion partnership expand - The Times of India",
@@ -14,23 +14,37 @@
       "feed": "Google News - luxury fashion"
     },
     {
+      "title": "Gucci, Crazies and the Frankies: Candour in the Luxury Goods Market - Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN3AyT0Q4d2JUTF9PTDJLamRpVVVPX2R1YkFjYm9XdTR2dE1JMUxRRXhabTgxc1VtYW1UNE1JMzY2aG5vSmZjQ0poQ2xJT0JaYWNxOHh2b25mRUY4X2dDY29rcktmVkItNGNUSF9NSm9wMUd2RWRyN1JKTEZ0cTVFYVFWdGpQSGZGNkpxMXNuclZVUDVPTmfSAZQBQVVfeXFMT0NMeTlJRXZTV0M4UDBVWEFYMGQwVUZtYjl5aGlDajRkcWFVNkE2YWF6Tjl3N0w0Q0Vzdy12V3VLN0FiSl9ieDE4XzhvbmtiWjBYWTZLNUk0VXJHREZ3NEZ4cEY4NWRHcFJaY256VGQ0b2pnazBNcFVlUW5HbmdfZEY5TzlkdWJIWE4tR2pqM0pWb2VhSA?oc=5",
+      "source": "Modern Ghana",
+      "publishedAt": "Sat, 02 Jan 2027 02:31:00 GMT",
+      "description": "Gucci, Crazies and the Frankies: Candour in the Luxury Goods Market Modern Ghana",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "Gucci’s owner has lost half its market value as shoppers push back on luxury’s years of steep price hikes. Now new controversy could worsen things - MoneyWise.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOXBqUEhvVld3dlMwcVNxRXZ5Y0h1N2J6R2N4QUQyRmd0U2YxQzRpNWdSczdQY2Z0bVhYWHphWUEyaE9BMHRtUGY2TVVHdGNfQmpURFF0WlE1bm9pS0lrNGk4aFA0NXozY3FWTFNGV3h3RHBialdkVkVwU0xqTWhnSEVxTC1YejRGRGdhbUxMVjloX0E?oc=5",
+      "source": "MoneyWise.com",
+      "publishedAt": "Fri, 01 Jan 2027 23:53:11 GMT",
+      "description": "Gucci’s owner has lost half its market value as shoppers push back on luxury’s years of steep price hikes. Now new controversy could worsen things MoneyWise.com",
+      "feed": "Google News - luxury business"
+    },
+    {
+      "title": "The Cigale returns: Dior gives couture history a modern twist - Ahram Online",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xOC1PZUJ4Mmh3emtrbkRnMHhkWDVTY0VuNGZ0SmpSVEZNYnY5blVPbUktdndWVnZGMmNmcWdqcVR1Z3dJVkw2eTJJWk8yRDNSdDJLODhVWU8zcDlGekctcGFlSzh1WUkyN3hzMzJZN3lHdHJPYVlR?oc=5",
+      "source": "Ahram Online",
+      "publishedAt": "Fri, 01 Jan 2027 21:40:33 GMT",
+      "description": "The Cigale returns: Dior gives couture history a modern twist Ahram Online",
+      "feed": "Google News - luxury lifestyle"
+    },
+    {
       "title": "Dior Spa New York: Haute Couture Facial, Treatments and Prices - Pursuitist",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZdlloSVZGQ3FHcUZOWW9VS1lPbm1UWk5sbmhUQkxJeVFRSGduODFpSlg4UkJ2eTN0UThhZXNia1B5UWZlNzZJZElIOFRBcE8zN05Z?oc=5",
       "source": "Pursuitist",
       "publishedAt": "Fri, 01 Jan 2027 20:37:57 GMT",
       "description": "Dior Spa New York: Haute Couture Facial, Treatments and Prices Pursuitist",
       "feed": "Google News - luxury lifestyle"
-    },
-    {
-      "title": "Elie Saab’s First Hotel In The Swiss Alps Brings Haute Couture To Hospitality - Outlook Luxe",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ091c1VXQUtiWDE3Y0phV1hsZjNmSVNMbTdqUlVnSU5BV3hWbUZDdEEyRWx2cVM4RmZpcHNfQlpFU0dzRC1IY2lfTUhCVTJNM0stMVRKNDhaWEpUbHlWUV9jMnFGMUJad2p5NFJHS01Mcm95WG9QMDFIWTZPM1M3YkRPNGtpTU5KUHZRckZEY3RpbHVnWFJlbEI5c2F1eU1mMVZ1Y2hsY0h1cUp4UzByNng4dDkzVEExeDA2Z19qcjB0MWNlODV4V9IB1gFBVV95cUxNTVR3cEIwVmhqNDRVYkxaUE9PZnZmZDU0WkE3cklFRmUwWDJmQzRzeG1JM3ZDTjRoOExvbkxoTHBHeU81Z1VSX2ZMTFlwYWpnekpNa1N0UkVzZmtGMTUtRFBRQjZZbGtua1BGY19VS2JrWUN1WGlWdWZkbUVYcFYxbVh6dmpGY3hwTW9aOHJVRXkwTTBMLWwyajFjcjQ2SUV0NmtUdGQ2dmZhZ0U0MTFBN2lWcWpwVkZZTFRJX3pJVEllSWF4eUpHWXlsc21HTXpTdWUzRlln?oc=5",
-      "source": "Outlook Luxe",
-      "publishedAt": "Fri, 01 Jan 2027 18:23:00 GMT",
-      "description": "Elie Saab’s First Hotel In The Swiss Alps Brings Haute Couture To Hospitality Outlook Luxe",
-      "feed": "Google News - luxury lifestyle"
     }
   ],
-  "fetchWarnings": [
-    "Error: Google News - luxury business failed: 429 Too Many Requests"
-  ]
+  "fetchWarnings": []
 }
